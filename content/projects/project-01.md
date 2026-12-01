@@ -5,10 +5,12 @@ client: JPMorgan Chase
 role: UX Design Lead
 timeline: 2021-2023
 goals: Learn why the campaign struggled to increase customer sign-ups.
-outcome: A service design map that outlined opportunities for engagement in the
+outcome: >-
+  A service design map that outlined opportunities for engagement in the
   Campaign Creation process.
-responsibilities: Facilitate service design within the Campaign Creation process
-  and with the Marketing team to identify opportunities to increase customers.
+responsibilities: >-
+  Facilitate service design within the Campaign Creation process and with the
+  Marketing team to identify opportunities to increase customers.
 team: Content designer, Marketing
 categories:
   - Service Design
@@ -25,7 +27,8 @@ drawer_whole: false
 prototype_size: half
 sections:
   - heading: Learning About Campaign Creation
-    text: The design team stepped in to collaborate with Marketing to understand the
+    text: >-
+      The design team stepped in to collaborate with Marketing to understand the
       Campaign Creation Process. We were a new team, so we approached the
       project as a learning opportunity. As the team described the process, we
       uncovered several undocumented aspects of campaign creation.
@@ -36,15 +39,18 @@ sections:
         caption: The existing map had areas of difficulty we were examining.
         size: half-text
   - heading: Revealing the Process
-    text: "The existing map the Marketing team used to describe the Campaign
-      Creation Process was limited. Through discussion, we learned that external
-      partners and teams at Chase were involved in creating the campaign, but
-      they were left out of the existing map. "
+    text: >-
+      The existing map the Marketing team used to describe the Campaign Creation
+      Process was limited. Through discussion, we learned that external partners
+      and teams at Chase were involved in creating the campaign, but they were
+      left out of the existing map. 
     images:
       - image: /images/projects/02_Process_ServiceDesign-2.png
         sound: false
         alt: Existing map from marketing was limited
-        caption: the research, workshop or competitive analysis shown here.
+        caption: >-
+          As I understood the space, I began with identifying categories from
+          the existing diagram.
         size: text-half
   - heading: Design a New Process Map
     text: >+
@@ -67,7 +73,8 @@ sections:
         caption: The design of a new map helped us identify gaps in the process.
         size: half-text
   - heading: Solving for Opportunities
-    text: This project caught senior leadership's attention after we identified
+    text: >-
+      This project caught senior leadership's attention after we identified
       opportunities in Campaign Creation. The content designer and I proposed a
       few ideas to move forward. As a short-term solution, we focused on
       improving customer communication.
@@ -75,7 +82,8 @@ sections:
       - image: /images/projects/HowMightWe_CampaignFlow-2.png
         sound: false
         alt: Documented opportunities in the process
-        caption: Our teams collaboratively brainstormed opportunities after we
+        caption: >-
+          Our teams collaboratively brainstormed opportunities after we
           identified the holistic process.
         size: text-half
   - heading: Themes of Opportunities
@@ -90,23 +98,20 @@ sections:
       - image: /images/projects/image-asset_2-2.png
         sound: false
         alt: Themes of Opportunities
-        caption: Examining the existing map, it was clear that there was a large amount
+        caption: >-
+          Examining the existing map, it was clear that there was a large amount
           of information that it did not represent.
         size: half-text
   - heading: Understanding Led to Focused Decision Making
-    text: >+
-      ##### After developing a holistic understanding of the Campaign Creation
-      Process, Chase acquired [Figg.com](http://Figg.com) to manage the Chase
-      Offers Campaign. My work on this project helped management identify the
-      flow's complexity and determine how to address it.
-
+    text: "##### After developing a holistic understanding of the Campaign Creation Process, Chase acquired\_[Figg.com](http://Figg.com)\_to manage the Chase Offers Campaign. My work on this project helped management identify the flow's complexity and determine how to address it.\n\n"
     images:
       - image: /images/projects/Service_Poster.png
         sound: false
         alt: Service Design for Campaign Offers
         size: full
   - heading: Collaboration Led to Fruitful Outcomes
-    text: It was a great opportunity to collaborate cross-functionally with the
+    text: >-
+      It was a great opportunity to collaborate cross-functionally with the
       Marketing team on this project to uncover opportunities within the
       Campaign Creation process. I enjoy work that reveals processes, empowering
       teams to make clear decisions and move forward.
