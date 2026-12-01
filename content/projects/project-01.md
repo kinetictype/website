@@ -99,8 +99,8 @@ sections:
         sound: false
         alt: Themes of Opportunities
         caption: >-
-          Examining the existing map, it was clear that there was a large amount
-          of information that it did not represent.
+          As we began to find themes for the opportunities, we found engagement
+          came up often.
         size: half-text
   - heading: Understanding Led to Focused Decision Making
     text: "##### After developing a holistic understanding of the Campaign Creation Process, Chase acquired\_[Figg.com](http://Figg.com)\_to manage the Chase Offers Campaign. My work on this project helped management identify the flow's complexity and determine how to address it.\n\n"
