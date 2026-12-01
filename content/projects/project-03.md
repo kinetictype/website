@@ -1,22 +1,25 @@
 ---
 title: "Increased Engagement in Business Banking "
-tagline: Introduced a tab structure to the platform that resulted in an increase
-  of 400% user engagement.
+tagline: >-
+  Introduced a tab structure to the platform that resulted in an increase of
+  400% user engagement.
 client: JPMorgan Chase
 role: UX Design Lead
 timeline: "2022"
-goals: The goal was to enable merchant acquisition and retention through
-  onboarding and to increase engagement with the Customer Insights portal, where
-  merchants run offer campaigns to Chase customers and monitor results
-outcome: Updated the Offers and Shopping business banking site to align with the
-  design system; created a line-of-business subcomponent library that extends
-  the Manhattan Design System; introduced a tab structure to provide access to
-  the portal's deep-dive pages.
-responsibilities: Lead UX Designer; synthesized existing research, conducted
-  competitive analysis, mapped the user journey, designed tablet and mobile
-  experiences, and led the sub-library strategy; cross-team collaboration.
-team: A new-hire designer, a content designer, and the product team collaborated
-  with the travel team on their sub-library approach.
+goals: >-
+  The goal was to enable merchant acquisition and retention through onboarding
+  and to increase engagement with the Customer Insights portal, where merchants
+  run offer campaigns to Chase customers and monitor results
+outcome: >-
+  Updated the Offers and Shopping business banking site to align with the design
+  system; created a line-of-business subcomponent library that extends the
+  Manhattan Design System; introduced a tab structure to provide access to the
+  portal's deep-dive pages.
+responsibilities: >-
+  Lead UX Designer; synthesized existing research, conducted competitive
+  analysis, mapped the user journey, designed tablet and mobile experiences, and
+  led the sub-library strategy; cross-team collaboration.
+team: A content designer, a junior designer, and engineers.
 categories:
   - UX/UI Design
   - Design Systems
@@ -45,8 +48,9 @@ sections:
       - image: /images/projects/beforeAfter_ChaseCI.png
         sound: false
         alt: "Placeholder: image that sets the context"
-        caption: "The before and after designs of the dashboard enhanced with a tab
-          stucture and incorporation of the design system. "
+        caption: >-
+          The before and after designs of the dashboard enhanced with a tab
+          stucture and incorporation of the design system. 
         size: half-text
   - heading: Shifting Focus Toward a Holistic View
     text: >+
@@ -81,17 +85,12 @@ sections:
       - image: /images/projects/CustomerInsightJourney.png
         sound: false
         alt: Visual storytelling for the position of our product.
-        caption: A visualization I created to create alignment with product owners and
+        caption: >-
+          A visualization I created to create alignment with product owners and
           research to position our product.
         size: half-text
   - heading: Creating Efficient Design Files
-    text: >+
-      ##### When our team began execution, we faced challenges with the
-      efficiency of our design files. To align our efforts with a mature line of
-      business, Chase Travel, I worked with my team to share a streamlined
-      approach to using Figma subcomponents across our line of business. This
-      improved our team's efficiency and enabled a faster release cycle.
-
+    text: "##### When our team began execution, we faced challenges with the efficiency of our design files.\_To align our efforts with a mature line of business, Chase Travel, I worked with my team to share a\_streamlined approach to using Figma\_subcomponents across our line of business. This improved our team's efficiency and enabled a faster release cycle.\n\n"
     images:
       - image: /images/projects/Small_Features.png
         sound: false
@@ -99,7 +98,8 @@ sections:
         caption: Small feature fixes before design joined the product triad.
         size: text-half
   - heading: Building our Line-of-Business Components
-    text: I worked across the organization to learn from more mature design teams,
+    text: >-
+      I worked across the organization to learn from more mature design teams,
       such as Chase Travel, about how they managed product deployments. Then, I
       upskilled my team on Figma component libraries. The sub-library enabled
       reuse and scaling across teams and faster file delivery for developers.
@@ -107,11 +107,13 @@ sections:
       - image: /images/projects/Component_Building.png
         sound: false
         alt: "Placeholder: design iteration or alternative"
-        caption: To enhance efficient delivery of our design files, I built a design
+        caption: >-
+          To enhance efficient delivery of our design files, I built a design
           library for faster exection.
         size: half-text
   - heading: Results Exceeded our Expectations
-    text: The shipped redesign increased engagement by 400%. Our team worked hard to
+    text: >-
+      The shipped redesign increased engagement by 400%. Our team worked hard to
       integrate Offers and Shopping into a unified part of the business banking
       platform.
     images:
@@ -121,7 +123,8 @@ sections:
         caption: Shipped product
         size: full
   - heading: Driven to Create Unity
-    text: We were a new team, and I built a component library for our line of
+    text: >-
+      We were a new team, and I built a component library for our line of
       business to enable efficient Figma updates and ensure consistency across
       our files and, ultimately, across Business Banking.
 ---
