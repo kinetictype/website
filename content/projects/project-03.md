@@ -7,9 +7,8 @@ client: JPMorgan Chase
 role: UX Design Lead
 timeline: "2022"
 goals: >-
-  The goal was to enable merchant acquisition and retention through onboarding
-  and to increase engagement with the Customer Insights portal, where merchants
-  run offer campaigns to Chase customers and monitor results
+  Increase engagement with the Customer Insights portal, where merchants run
+  offer campaigns to Chase customers and monitor the results.
 outcome: >-
   Updated the Offers and Shopping business banking site to align with the design
   system; created a line-of-business subcomponent library that extends the
