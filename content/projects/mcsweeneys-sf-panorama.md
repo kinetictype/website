@@ -45,7 +45,7 @@ sections:
       My goal was to let readers see the holdings, building by building, in a
       style that reflects the era when these properties were built. When drawing
       more than 100 Lembi properties, I time-traveled to 1910 as I brought them
-      to ink. 
+      to ink.
     images:
       - image: /images/projects/01_panorama-spread2-1.png
         alt: "Two-page San Francisco Panorama spread titled We Have No Comment Thank You Very Much, surrounded by ink drawings of Lembi Group buildings"

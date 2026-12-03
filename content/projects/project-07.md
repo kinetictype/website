@@ -49,7 +49,7 @@ sections:
     images:
       - image: /images/projects/girl-effect/01_girl-currency-economy.png
         sound: false
-        alt: "Concept diagram of the girl currency "
+        alt: "Concept diagram of the girl currency"
         caption: >-
           A high-level look at the girl currency economy; for every action a
           girl takes, part of its value goes to NGOs and the rest goes to her.
@@ -163,7 +163,7 @@ sections:
       touchpoints a girl would encounter. As we explored how the program would
       work, I designed several concept diagrams to explain the girl currency
       economy. A customer journey map spanning marketing, people, and digital
-      touchpoints helped us identify which option to test. 
+      touchpoints helped us identify which option to test.
     images:
       - image: /images/projects/girl-effect/girl-effect-iphone-prototype.svg
         alt: "Interactive prototype of the Girl Effect iPhone app"

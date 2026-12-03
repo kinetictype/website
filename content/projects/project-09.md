@@ -42,7 +42,7 @@ sections:
         alt: "Legacy Workday fill patterns on a bar chart, with mismatched dot and cross patterns"
         caption: >-
           I began by researching the legacy fill patterns on the Workday
-          platform. 
+          platform.
         size: half-text
   - heading: Define Logic to Display the Patterns
     text: >-
@@ -120,4 +120,4 @@ sections:
       and were incorporated into the design system. The project was well
       received and improved accessibility across the platform.
 ---
-When I joined the company, Workday Analytics was replacing the current visualization library with one capable of handling larger volumes of data. Over two months, I audited the current framework, conceptualized a pattern-based approach, implemented the designs, and tested the patterns internally. Accessibility is the ethically right thing to do. I was thrilled to have the opportunity to contribute to this feature. 
+When I joined the company, Workday Analytics was replacing the current visualization library with one capable of handling larger volumes of data. Over two months, I audited the current framework, conceptualized a pattern-based approach, implemented the designs, and tested the patterns internally. Accessibility is the ethically right thing to do. I was thrilled to have the opportunity to contribute to this feature.

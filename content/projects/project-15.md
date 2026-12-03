@@ -10,7 +10,7 @@ outcome: >-
   and viewing videos. I also designed the drawer feature for the Android phone.
   I visualized aspects of how the application works to communicate clearly
   within the team.
-responsibilities: "I worked on interaction design and concept design. "
+responsibilities: "I worked on interaction design and concept design."
 team: >-
   Reported to Cisco's principal UX designer and worked with a product manager
   to review requirements.
@@ -38,7 +38,7 @@ sections:
     images:
       - image: /images/projects/01_NEWuse-case-diagram.png
         sound: false
-        alt: "Use-case diagrams "
+        alt: "Use-case diagrams"
         caption: >-
           Use-case diagrams, based on interviews, show five ways people share
           videos through channels.

@@ -1,5 +1,5 @@
 ---
-title: " Healthcare Software Documentation"
+title: "Healthcare Software Documentation"
 tagline: "Mapping how a healthcare software program gets made."
 client: Emmi Solutions
 role: Interface and information graphics designer
@@ -86,4 +86,4 @@ sections:
       departure. Management used the diagram to plan staffing and process steps
       and to communicate with potential investors and shareholders.
 ---
-Emmi Solutions developed Emmi programs, interactive Flash videos that help patients understand a medical procedure before they undergo it. I documented the production process for Emmi programs before the system's architect left, and restructured the scheduling pages in the Emmi Manager to improve the interface. 
+Emmi Solutions developed Emmi programs, interactive Flash videos that help patients understand a medical procedure before they undergo it. I documented the production process for Emmi programs before the system's architect left, and restructured the scheduling pages in the Emmi Manager to improve the interface.

@@ -59,7 +59,7 @@ sections:
       application would work. The development team needed to build a new
       platform for the product. Although the Discovery Boards platform was a
       static tool used for visualizing data, it had the most promise for
-      building out the Analytic Application dashboard. 
+      building out the Analytic Application dashboard.
     images:
       - image: /images/projects/WorkflowSketch.png
         sound: false
@@ -85,7 +85,7 @@ sections:
     images:
       - image: /images/projects/people-analytics-browser-prototype.svg
         sound: false
-        alt: "Prototype of early wireframes "
+        alt: "Prototype of early wireframes"
         caption: >-
           A prototype of the early wireframes, built to make sense of the
           application.

@@ -1,7 +1,7 @@
 ---
 title: The Deep Book Microsite
 tagline: "Bringing deep-sea creatures to life online by designing a microsite to market a book."
-client: "University of Chicago Press "
+client: "University of Chicago Press"
 role: Motion Graphics Designer
 goals: >-
   Market the book, The Deep, with a microsite that brings its deep-sea creatures

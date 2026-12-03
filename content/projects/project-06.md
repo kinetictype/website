@@ -124,4 +124,4 @@ credits:
   - name: Placeholder Name
     role: Engineer
 ---
-Cisco MSX is a platform that enables service providers to create and manage services across physical and virtual network elements. It lets service providers offer customers a flexible selection of services that they can easily customize through a self-service portal. 
+Cisco MSX is a platform that enables service providers to create and manage services across physical and virtual network elements. It lets service providers offer customers a flexible selection of services that they can easily customize through a self-service portal.

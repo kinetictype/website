@@ -59,7 +59,7 @@ sections:
         size: text-half
   - heading: Actualize Feature Requirements
     text: "I mapped the marketer and administrator process flows and connected them to the system diagram. I framed the project, wrote requirements with the
-      engineering lead, and created product wireframes. "
+      engineering lead, and created product wireframes."
     images:
       - image: /images/projects/02_ui-requirementsNEW-1.png
         sound: false

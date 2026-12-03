@@ -5,7 +5,7 @@ client: Google/Fluid Agency
 role: UX Designer
 timeline: April 2013
 goals: "Create an Android app that displays several aspects of the Google
-  Shopping Express shopping experience. "
+  Shopping Express shopping experience."
 outcome: Documented the ecosystem of the product and its various touchpoints across desktop and mobile platforms.
 responsibilities: Created several screens to display shopping categories, view
   the cart, add a category, check out, remove from checkout, change quantity,
@@ -40,7 +40,7 @@ sections:
     images:
       - image: /images/projects/ServiceMap-1.png
         sound: false
-        alt: "Service map "
+        alt: "Service map"
         caption: "The service map: the shopper's journey loops from physical to digital
           and back, through order, item suggestion, payment, and delivery."
         size: text-half
@@ -64,7 +64,7 @@ sections:
     images:
       - image: /images/projects/Wireframes01.png
         sound: false
-        alt: "wireframes of the navigation "
+        alt: "wireframes of the navigation"
         caption: "Navigation drill-down: Shop By Department, then Grocery, Dairy, and
           Milk."
         size: text-half

@@ -93,7 +93,7 @@ sections:
   - heading: Animation of Marks
     text: >-
       This concept explored a graphic identity that would move. This reinforced
-      the metaphor of the Merchandise Mart: a movable exhibition space. 
+      the metaphor of the Merchandise Mart: a movable exhibition space.
     images:
       - image: /images/projects/mmp-sequence-wire-1.gif
         sound: false

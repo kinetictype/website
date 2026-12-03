@@ -13,7 +13,7 @@ responsibilities: Visual design, information design, information architecture, a
 team: Information Architects
 categories:
   - UX/UI Design
-years: "2011 "
+years: "2011"
 section: work
 start_year: 2011
 featured: false

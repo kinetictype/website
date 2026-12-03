@@ -38,7 +38,7 @@ sections:
     images:
       - image: /images/projects/01_flow-diagram-1.png
         sound: false
-        alt: "Flow diagram "
+        alt: "Flow diagram"
         caption: 'Two paths from search: "family facts" for a last name, and "records"
           for a first and last name, each leading through sample records to
           sign-up.'
@@ -62,7 +62,7 @@ sections:
     images:
       - image: /images/projects/02_search-for-your-family.png
         sound: false
-        alt: "Wireframe of the Gardiner Family "
+        alt: "Wireframe of the Gardiner Family"
         caption: Preliminary wireframe examining how to display the record counts.
         size: text-half
   - heading: Comparing the layouts

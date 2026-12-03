@@ -1,5 +1,5 @@
 ---
-title: "Increased Engagement in Business Banking "
+title: "Increased Engagement in Business Banking"
 tagline: "Introduced a tab structure to the platform that resulted in a 400% increase in user engagement."
 client: JPMorgan Chase
 role: UX Design Lead
@@ -47,7 +47,7 @@ sections:
         alt: "Before and after views of the Chase for Business Customer Insights dashboard, the after view adding a row of tabs and design system styling"
         caption: >-
           The before-and-after designs of the dashboard enhanced with a tab
-          structure and incorporation of the design system. 
+          structure and incorporation of the design system.
         size: half-text
   - heading: Shifting Focus Toward a Holistic View
     text: >+

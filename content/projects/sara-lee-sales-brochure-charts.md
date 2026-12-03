@@ -3,7 +3,7 @@ title: Sara Lee Sales Brochure Charts
 tagline: A consistent, illustrated chart style for Sara Lee's sales brochures.
 summary: Give the information graphics in Sara Lee's sales brochures a more
   illustrative, dynamic look.
-client: "Sara Lee Corp/Launch Creative Marketing "
+client: "Sara Lee Corp/Launch Creative Marketing"
 role: Visualization Designer
 timeline: January 2007
 goals: Give the information graphics in Sara Lee's sales brochures a more
@@ -110,6 +110,6 @@ sections:
     text: "I was brought in to work with Launch Design Agency to build infographics
       with a dimension effect. I broke traditional graph rules for clarity and
       went all in on more illustrative charts. The team was energized, and so
-      was the client. It was worth it. "
+      was the client. It was worth it."
 ---
 Multiple charts in one consistent style across several brochures.

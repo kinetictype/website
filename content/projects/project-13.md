@@ -7,7 +7,7 @@ goals: >-
   An interactive tool that lets executives compare their product's UX with
   competitors' over time.
 outcome: >-
-  Displayed research data as an interactive experience. It was previously a printed, story-driven description of different business areas. 
+  Displayed research data as an interactive experience. It was previously a printed, story-driven description of different business areas.
 responsibilities: Data analysis, critique sessions, and mockups.
 team: A data scientist, a researcher, and a product manager.
 categories:

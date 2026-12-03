@@ -7,7 +7,7 @@ client: Restylane / Williams-Labadie
 role: Information Architect
 timeline: February – May 2007
 goals: "Transfer business from customers accessing a CD-ROM to customers
-  visiting a website. "
+  visiting a website."
 outcome: Site architecture developed through card sorting and multiple
   iterations, around which the firm could build the website.
 responsibilities: I independently analyzed the existing and new content, then

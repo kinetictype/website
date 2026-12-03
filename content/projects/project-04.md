@@ -11,7 +11,7 @@ outcome: >-
 responsibilities: >-
   I worked on the visual design, interaction design, design system, and concept
   design.
-team: "Managing directors and engineers "
+team: "Managing directors and engineers"
 categories:
   - Data Visualization
   - UX/UI Design
@@ -79,7 +79,7 @@ sections:
           independently after collaborating on the right direction. Goldman
           Sachs Research provides cutting-edge thought leadership across more than
           3,000 securities and more than 45 economies in every major market; it was
-          an honor to help communicate it. 
+          an honor to help communicate it.
 
   - heading: Opportunity to Clarify Complexity
     text: >-
@@ -115,4 +115,4 @@ sections:
       road ahead. Designing and developing SVGs while collaborating with
       Managing Directors in the bank's Research arm was highly rewarding.
 ---
-Goldman Sachs was committed to providing interactive graphics for Investment Research stories to add value to insights and analysis across the equity, fixed income, currency, and commodities markets. I joined the firm to build engaging interactive data stories for the research portal during a global pandemic. I consulted with Managing Directors across the department, then designed and developed several interactive graphics throughout the year. 
+Goldman Sachs was committed to providing interactive graphics for Investment Research stories to add value to insights and analysis across the equity, fixed income, currency, and commodities markets. I joined the firm to build engaging interactive data stories for the research portal during a global pandemic. I consulted with Managing Directors across the department, then designed and developed several interactive graphics throughout the year.

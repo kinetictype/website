@@ -13,7 +13,7 @@ outcome: >-
 responsibilities: >-
   Daily, I created visual stories for the printed paper and digital visual
   explanations for in-depth reporting on ChicagoTribune.com.
-team: " Reporters, visualization artists, illustrators, page designers, and editors."
+team: "Reporters, visualization artists, illustrators, page designers, and editors."
 categories:
   - Data Visualization
 years: 2004–2007
@@ -32,7 +32,7 @@ sections:
   - heading: Every Day a New Adventure
     text: >-
       Every day at the Chicago Tribune was a new adventure. Depending on the
-      news of the day, I worked on 2-3 small visualizations, or, when news broke, I collaborated with other artists to contribute to a larger
+      news of the day, I worked on two or three small visualizations, or, when news broke, I collaborated with other artists to contribute to a larger
       data story that filled an entire page. At times, I worked on a page-one
       story, designing and illustrating a visualization while editors watched me
       work. No matter the situation, I was thrilled to contribute to the team
@@ -65,7 +65,7 @@ sections:
     images:
       - image: /images/projects/CocktailNerds_814.png
         sound: false
-        alt: "illustration of a cocktail party "
+        alt: "illustration of a cocktail party"
         caption: At times, illustration took precedence over visualizing data.
         size: half-text
   - heading: Working Within Tight Deadlines Daily
@@ -75,7 +75,7 @@ sections:
       enjoyed the rhythm. It is a constant cycle of feedback and collaboration,
       which makes the work great. I quickly learned my limits so I could meet
       deadlines. Unfortunately, that meant that sometimes an idea could be
-      great, but time constraints required a simpler solution. 
+      great, but time constraints required a simpler solution.
 
     images:
       - image: /images/projects/ATT_Tribune.png
@@ -119,4 +119,4 @@ sections:
       a brilliant visualization team, but it was also an honor to speak with
       critics and writers daily.
 ---
-Being part of a great newspaper like the Chicago Tribune was an exciting journey and an honor, working in an iconic building just below its famous buttresses. Highlights of my experience included creating daily print infographics describing the Art Institute expansion and producing some of the first interactive graphics on the web. 
+Being part of a great newspaper like the Chicago Tribune was an exciting journey and an honor, working in an iconic building just below its famous buttresses. Highlights of my experience included creating daily print infographics describing the Art Institute expansion and producing some of the first interactive graphics on the web.

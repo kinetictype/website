@@ -44,7 +44,7 @@ sections:
     images:
       - image: /images/projects/01_Improved_service-blueprint.png
         sound: false
-        alt: "Map of the Fitbit self-service ecosystem "
+        alt: "Map of the Fitbit self-service ecosystem"
         caption: >-
           A service blueprint to align three teams showing how customers reach
           help, the community forums, product care, how-to videos, and contact support.
@@ -56,7 +56,7 @@ sections:
       Authentication, Community Forum, and Help teams, each with a very
       different view of what to prioritize. To align them, I mapped the user
       journey for how customers reached help. The map unified our efforts and
-      clarified requirements for the first design phase. 
+      clarified requirements for the first design phase.
     images:
       - image: /images/projects/project-05-fitbit/02_email-issues-chart.png
         sound: false
@@ -75,7 +75,7 @@ sections:
       point. How might we help customers narrow their search quickly without
       contacting support? Fitbit had a large amount of quantitative data on how
       people used the site, so the research started there: support email data,
-      site analytics, and heatmaps. 
+      site analytics, and heatmaps.
     images:
       - image: /images/projects/heatMaps-1.png
         sound: false
@@ -94,7 +94,7 @@ sections:
       identify a tracker, search, and reach the community. After the first
       month, I joined forces with the product team for feedback. The critique
       sessions bridged gaps between teams and improved relationships, and the
-      cross-team meetings continued beyond this effort. 
+      cross-team meetings continued beyond this effort.
     images:
       - image: /images/projects/project-05-fitbit/05_sketch-review-wall.jpg
         sound: false
@@ -136,7 +136,7 @@ sections:
     images:
       - image: /images/projects/06_NEWsystem-map.png
         sound: false
-        alt: "System map "
+        alt: "System map"
         caption: >-
           The system map connected every screen of help.fitbit.com, the
           community forums, and the logged-in experience.
