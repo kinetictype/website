@@ -25,7 +25,7 @@ start_year: 2024
 featured: true
 featured_order: 1
 hidden: false
-description: Placeholder description of project 02 for search engines and link previews.
+description: Developer portal, Tool based design, engineering and design tools
 cover: /images/logos/Reset password_mock.png
 drawer_image_alt: Apiture Developer Portal Test Customers
 drawer_whole: false
