@@ -4,12 +4,15 @@ tagline: Explaining Darwill's prepress process in six steps.
 client: David James Group for Darwill
 role: Information Graphics Designer
 timeline: "2007"
-goals: Clarify the benefits of the Darwill process versus the old way that took
-  too much time.
-outcome: A six-step process infographic with 3D rendering, and two diagrams for
-  a brochure that visually explained business processes.
-responsibilities: I worked on visual and concept design while the creative
-  director provided content to me.
+goals: >-
+  Clarify the benefits of the Darwill process versus the old way that took too
+  much time.
+outcome: >-
+  A six-step process infographic with 3D rendering, and two diagrams for a
+  brochure that visually explained business processes.
+responsibilities: >-
+  I worked on visual and concept design while the creative director provided
+  content to me.
 team: I worked directly with the creative director.
 categories:
   - Data Visualization
@@ -18,8 +21,9 @@ section: work
 start_year: 2007
 featured: false
 hidden: false
-description: An information graphic for a Darwill brochure that explains the
-  automated BreezeWay prepress process, developed in six steps.
+description: >-
+  An information graphic for a Darwill brochure that explains the automated
+  BreezeWay prepress process, developed in six steps.
 cover: /images/logos/darwill.svg
 drawer_image: /images/projects/NEW_finalDiagram.png
 drawer_image_alt: The BreezeWay prepress diagram for Darwill
@@ -27,7 +31,8 @@ drawer_whole: false
 prototype_size: half
 sections:
   - heading: Prepress the Traditional Way
-    text: The traditional way took days or weeks; designers tracked down images,
+    text: >-
+      The traditional way took days or weeks; designers tracked down images,
       printers prepared files, and marked-up proofs went back and forth via
       messenger or overnight mail. BreezeWay brought those steps online, so
       approval took minutes or hours. I created a before-and-after information
@@ -36,11 +41,13 @@ sections:
       - image: /images/projects/Artboard 2@2x-1.png
         sound: false
         alt: v1
-        caption: "The finished brochure spread: prepress the traditional way on the
-          left, prepress the BreezeWay on the right."
+        caption: >-
+          The finished brochure spread: prepress the traditional way on the
+          left, prepress the BreezeWay on the right.
         size: half-text
   - heading: Making a complex process clear
-    text: My goal was a diagram marketers could read at a glance, showing how files
+    text: >-
+      My goal was a diagram marketers could read at a glance, showing how files
       move through Darwill's four tools and who is involved at each step. How
       might we show the time BreezeWay saves, from days and weeks to minutes and
       hours?
@@ -50,7 +57,8 @@ sections:
         alt: v2
         size: text-half
   - heading: Developing the diagram in six steps
-    text: I developed the diagram in six steps. Early versions mapped the flow with
+    text: >-
+      I developed the diagram in six steps. Early versions mapped the flow with
       line art. Later versions added 3D rendering, a color for each tool, and
       callouts explaining what happens at each point in the process.
     images:
@@ -59,7 +67,8 @@ sections:
         alt: v3
         size: half-text
   - heading: Pairing the diagram with a legend
-    text: To keep the diagram uncluttered, I moved the detailed descriptions into
+    text: >-
+      To keep the diagram uncluttered, I moved the detailed descriptions into
       color-coded panels, one for each tool. Each panel uses the same color as
       its corresponding circle in the diagram, making it easy for readers to
       move between the two.
@@ -69,7 +78,8 @@ sections:
         alt: v4
         size: text-half
   - heading: Infographics to Explain a Process
-    text: After my time at the Chicago Tribune as a visual journalist, I began
+    text: >-
+      After my time at the Chicago Tribune as a visual journalist, I began
       creating infographic illustrations that explained complex projects in a
       simple, clear way. Building on this skill, I developed a consultancy that
       involved listening closely and iterating with clients to bring graphics to
@@ -78,8 +88,9 @@ sections:
       - image: /images/projects/darwill/05_process-diagram.png
         sound: false
         alt: Final BreezeWay diagram
-        caption: The final diagram, with callouts explaining each step from asset upload
-          to collaborative online proofing.
+        caption: >-
+          The final diagram, with callouts explaining each step from asset
+          upload to collaborative online proofing.
         size: full
 ---
-Darwill, a commercial printer, automated its prepress process and named it BreezeWay. For a brochure, the David James Group approached me to create a diagram explaining how BreezeWay works and why it is better than the traditional way. Create a diagram explaining Darwill's automated "BreezeWay" prepress process for a brochure.
+Darwill, a commercial printer, automated its prepress process and named it BreezeWay. For a brochure, the David James Group approached me to create a diagram explaining how BreezeWay works and why it is better than the traditional way.
