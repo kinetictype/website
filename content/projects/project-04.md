@@ -49,7 +49,7 @@ sections:
       The small file format allowed us to work with the current CMS platform
       without long loading times. I rolled up my developer sleeves and
       occasionally leaned on a developer from the Core UX Team to churn out
-      several Interactive Graphics over the year.
+      several interactive graphics over the year.
     images:
       - video: /images/projects/Simulus.mp4
         sound: false
