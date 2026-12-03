@@ -93,7 +93,7 @@ sections:
       - video: /images/projects/HybridCloud-from-svg (1).mp4
         sound: false
         alt: Hybrid Cloud
-        caption: Illustrating the effects of the hybrid cloud and their capabilities.
+        caption: Illustrating the effects of the hybrid cloud and its capabilities.
         size: full
   - heading: Evergreen Content
     text: >+
