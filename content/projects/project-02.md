@@ -8,7 +8,7 @@ role: UX Designer
 timeline: "2025"
 goals: Build out Developer Portal functionality to enable test customers.
 outcome: >-
-  Designed features for the Developer portal and established a component design
+  Designed features for the Developer Portal and established a component design
   library to improve scalability.
 responsibilities: |-
   Design System, 
