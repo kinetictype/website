@@ -25,6 +25,7 @@ description: >-
   An information graphic for a Darwill brochure that explains the automated
   BreezeWay prepress process, developed in six steps.
 cover: /images/logos/darwill.svg
+cover_alt: "Darwill logo"
 drawer_image: /images/projects/NEW_finalDiagram.png
 drawer_image_alt: The BreezeWay prepress diagram for Darwill
 drawer_whole: false
@@ -40,7 +41,7 @@ sections:
     images:
       - image: /images/projects/Artboard 2@2x-1.png
         sound: false
-        alt: v1
+        alt: "First line-art draft of the BreezeWay diagram: files flow from ImageQuest to the designer and Prepare, then to Insight, where the client, agency and Darwill review projects inside a Matchprint circle"
         caption: >-
           The finished brochure spread: prepress the traditional way on the
           left, prepress the BreezeWay on the right.
@@ -54,7 +55,7 @@ sections:
     images:
       - image: /images/projects/Artboard 3@2x-1.png
         sound: false
-        alt: v2
+        alt: "Second line-art draft of the BreezeWay diagram, with the designer linked directly to Insight and Matchprint moved to a small callout"
         size: text-half
   - heading: Developing the Diagram in Six Steps
     text: >-
@@ -64,7 +65,7 @@ sections:
     images:
       - image: /images/projects/Artboard 4@2x-2.png
         sound: false
-        alt: v3
+        alt: "Third draft of the BreezeWay diagram with 3D rendering and a color for each tool: teal ImageQuest, blue Prepare, orange Insight and a purple Matchprint monitor"
         size: half-text
   - heading: Pairing the Diagram with a Legend
     text: >-
@@ -75,7 +76,7 @@ sections:
     images:
       - image: /images/projects/Artboard 6@2x.png
         sound: false
-        alt: v4
+        alt: "Near-final BreezeWay diagram with callouts and color-coded legend panels for ImageQuest, Prepare, InSite and Matchprint Virtual Software"
         size: text-half
   - heading: Infographics to Explain a Process
     text: >-

@@ -26,6 +26,7 @@ description: >-
   A modular logo concept for Merchandise Mart Properties, designed at Thirst with
   Rick Valicenti, where blocks stand for the letters of the name.
 cover: /images/logos/3rstLogo.svg
+cover_alt: "Thirst logo"
 drawer_image: /images/projects/mmp-form-C-2.gif
 drawer_image_alt: Animated Merchandise Mart Properties mark, built from colored blocks
 drawer_whole: false

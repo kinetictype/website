@@ -89,6 +89,7 @@ sections:
       wireframes.
     images:
       - image: /images/projects/ServiceMap-1.png
+        alt: "Google Shopping Express service map: a loop from the physical shopper through order, item suggestion, payment and delivery, with questions noted at each stage"
         sound: false
         size: full
   - heading: Design of the Ecosystem

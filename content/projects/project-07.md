@@ -168,6 +168,7 @@ sections:
       touchpoints helped us identify which option to test. 
     images:
       - image: /images/projects/girl-effect/girl-effect-iphone-prototype.svg
+        alt: "Interactive prototype of the Girl Effect iPhone app"
         sound: false
         size: full
   - heading: Service Design Moved the Project Forward

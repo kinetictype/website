@@ -34,7 +34,7 @@ sections:
     images:
       - image: /images/projects/image-asset.png
         sound: false
-        alt: "Placeholder: image that sets the context"
+        alt: "The Marketing team's Local Offers campaign process map, marked up with sticky-note questions about categories, box shapes, CDLX and step timing"
         caption: The existing map had areas of difficulty we were examining.
         size: half-text
   - heading: Revealing the Process
@@ -66,7 +66,7 @@ sections:
     images:
       - image: /images/projects/Service_Poster-1.png
         sound: false
-        alt: "Placeholder: framework or design principles"
+        alt: "New Campaign Creation service map with swimlanes for external partners, Chase, the merchant, a timeline and the consumer, across onboarding, targeting and post-campaign"
         caption: The design of a new map helped us identify gaps in the process.
         size: half-text
   - heading: Solving for Opportunities

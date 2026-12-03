@@ -26,6 +26,7 @@ description: Placeholder description of project 04 for search engines and link p
 cover: /images/logos/goldman-sachs.svg
 cover_alt: Goldman Sachs logo
 drawer_image: /images/projects/thumbs/goldman-sachs.webp
+drawer_image_alt: "Goldman Sachs interactive graphic, Streaming Video Options Overwhelm Consumers, shown on a laptop"
 drawer_whole: true
 prototype_url: "\n\n"
 prototype_size: half

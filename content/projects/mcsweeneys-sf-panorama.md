@@ -23,6 +23,7 @@ description: >-
   Ink drawings of more than 100 Lembi Group properties for a real-estate exposé
   in McSweeney's San Francisco Panorama.
 cover: /images/logos/McSweenys-chair.svg
+cover_alt: "McSweeney's logo"
 drawer_image: /images/projects/coverfullSpread02-1200.jpg
 drawer_image_alt: The San Francisco Panorama spread with illustrations of Lembi properties
 drawer_whole: false
@@ -48,6 +49,7 @@ sections:
       to ink. 
     images:
       - image: /images/projects/01_panorama-spread2-1.png
+        alt: "Two-page San Francisco Panorama spread titled We Have No Comment Thank You Very Much, surrounded by ink drawings of Lembi Group buildings"
         sound: false
         size: full
   - heading: From Photographs to the Page
@@ -64,6 +66,7 @@ sections:
           escape
         size: third-text
       - image: /images/projects/05_building-4.png
+        alt: "Ink drawing of 1235 Bay Street, a four-story apartment building with bay windows and a fire escape"
         sound: false
         size: third-text
   - heading: Contributing to a Unique Team

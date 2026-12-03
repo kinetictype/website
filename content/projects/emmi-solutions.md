@@ -24,6 +24,7 @@ description: >-
   Documenting how Emmi Solutions produced its patient education programs, and
   restructuring the Schedule an Emmi screen in Emmi Manager.
 cover: /images/logos/emmi.svg
+cover_alt: "Emmi Solutions logo"
 drawer_image: /images/projects/NEW_Emmi_process_diagram-1.png
 drawer_image_alt: Emmi Solutions new program process diagram
 drawer_whole: false

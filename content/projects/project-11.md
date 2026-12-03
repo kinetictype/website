@@ -105,10 +105,11 @@ sections:
     images:
       - image: /images/projects/08-11-06_SECURITY_3542-2.png
         sound: false
-        alt: "Placeholder: result or shipped product"
+        alt: "Chicago Tribune timeline graphic of U.S. terror threat levels from 2002 to 2006, ending with the first red alert on August 10, 2006"
         caption: Mapping security risks over time.
         size: full
       - image: /images/projects/lollapalooza_grapic-1.png
+        alt: "Illustrated Lollapalooza 2006 map of Grant Park, with stages as colored banners, Buckingham Fountain and pop-up landmarks along the edges"
         sound: false
         caption: >-
           I was inspired by pop-up books and how Grant Park was transformed by

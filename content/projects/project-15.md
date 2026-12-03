@@ -53,6 +53,7 @@ sections:
       adding to a playlist, and viewing video.
     images:
       - image: /images/projects/flipshare-favorite.gif
+        alt: "Flipshare Android prototype: tapping the star in a channel's action bar adds a video to Favorites and keeps the icon highlighted"
         sound: false
         size: text-half
   - heading: A Drawer of Actions

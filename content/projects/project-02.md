@@ -27,6 +27,7 @@ featured_order: 1
 hidden: false
 description: Developer portal, Tool based design, engineering and design tools
 cover: /images/logos/Reset password_mock.png
+cover_alt: "Apiture Developer Portal My Test Customers screen with a reset password prompt, shown on a laptop"
 drawer_image_alt: Apiture Developer Portal Test Customers
 drawer_whole: false
 top_image_alt: Concept diagram
@@ -56,7 +57,7 @@ sections:
     images:
       - image: /images/projects/Developer Portal - December 2024.png
         sound: false
-        alt: "Placeholder: research or workshop artifact"
+        alt: "Workshop board for test customers: why and what, with a developer creating up to five retail and five commercial test customers and no data sharing between them"
         caption: I workshopped with the Product Manager to understand the goals.
         size: text-half
   - heading: Prototyping the Experience
@@ -104,7 +105,7 @@ sections:
     images:
       - image: /images/projects/SystemDiscrepencies.png
         sound: false
-        alt: "Placeholder: design iteration or alternative"
+        alt: "Side-by-side audit of Developer Portal typography and bespoke components against the matching AUI Design System components"
         caption: >-
           Documented discrepancies between the two libraries to help with
           migration.

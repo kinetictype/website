@@ -46,7 +46,7 @@ sections:
     images:
       - image: /images/projects/beforeAfter_ChaseCI.png
         sound: false
-        alt: "Placeholder: image that sets the context"
+        alt: "Before and after views of the Chase for Business Customer Insights dashboard, the after view adding a row of tabs and design system styling"
         caption: >-
           The before-and-after designs of the dashboard enhanced with a tab
           structure and incorporation of the design system. 
@@ -61,7 +61,7 @@ sections:
     images:
       - image: /images/projects/Dashboard_Analysis-1.png
         sound: false
-        alt: "Placeholder: research or workshop artifact"
+        alt: "The original Customer Insights dashboard annotated with sticky notes on inconsistent spacing, colors, link styles and navigation"
         caption: Our team analyzed the homepage to move toward increased engagement.
         size: text-half
   - heading: Strategically Aligned with Product
@@ -89,7 +89,7 @@ sections:
     images:
       - image: /images/projects/Small_Features.png
         sound: false
-        alt: "Placeholder: a challenge and how you solved it"
+        alt: "Earlier small feature updates to the Geographic Insights page, showing ZIP code and distance-to-store modules before and after"
         caption: Small feature fixes before design joined the product triad.
         size: text-half
   - heading: Building Our Line-of-Business Components
@@ -101,7 +101,7 @@ sections:
     images:
       - image: /images/projects/Component_Building.png
         sound: false
-        alt: "Placeholder: design iteration or alternative"
+        alt: "Line-of-business components for desktop, tablet and mobile: Customer Insights headers, navigation and tab states"
         caption: >-
           To enhance efficient delivery of our design files, I built a design
           library for faster execution.
@@ -114,7 +114,7 @@ sections:
     images:
       - image: /images/projects/Cover_EndScreen02.png
         sound: false
-        alt: "Placeholder: result or shipped product"
+        alt: "The shipped Customer Insights dashboard on a laptop, with tabs for summary, sales, location, profile, shopping methods, transaction times and purchasing trends"
         caption: Shipped product
         size: full
   - heading: Driven to Create Unity

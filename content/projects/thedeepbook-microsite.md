@@ -23,6 +23,7 @@ start_year: 2007
 featured: false
 hidden: false
 cover: /images/logos/U_of_Chicago_Press.svg
+cover_alt: "University of Chicago Press logo"
 drawer_image: /images/projects/03_deep-book-1.png
 drawer_image_alt: The Deep Book microsite
 drawer_whole: false
@@ -37,7 +38,7 @@ sections:
     images:
       - image: /images/projects/DEEP.png
         sound: false
-        alt: "Placeholder: image that sets the context"
+        alt: "The Deep Book microsite: a glowing blacksnout fish on a black background with its name, size and depth"
         size: half-text
   - heading: Outcome
     images:

@@ -24,7 +24,7 @@ description: Placeholder description of project 09 for search engines and link p
 cover: /images/logos/workdayColor.svg
 cover_alt: Workday logo
 drawer_image: /images/projects/thumbs/workday-chart-accessibility.webp
-drawer_image_alt: Placeholder image for project 09
+drawer_image_alt: "Workday bubble chart with accessible dotted fill patterns, shown on a laptop"
 drawer_whole: true
 prototype_size: half
 sections:
@@ -39,7 +39,7 @@ sections:
     images:
       - image: /images/projects/Before_FillPattern_WD.png
         sound: false
-        alt: "Placeholder: image that sets the context"
+        alt: "Legacy Workday fill patterns on a bar chart, with mismatched dot and cross patterns"
         caption: >-
           I began by researching the legacy fill patterns on the Workday
           platform. 
@@ -79,7 +79,7 @@ sections:
     images:
       - image: /images/projects/FillPattern_logic.png
         sound: false
-        alt: "Placeholder: a challenge and how you solved it"
+        alt: "Diagonal-line fill pattern logic in black and white, one color and two colors, each shown normal and reversed with foreground and background labels"
         caption: >-
           To sort out the contrast levels, I looked at normal and reverse
           pattern structure.
@@ -91,7 +91,7 @@ sections:
     images:
       - image: /images/projects/FP_Interpolation (1).png
         sound: false
-        alt: "Placeholder: design iteration or alternative"
+        alt: "CodePen comparing color rows interpolated at 0.35 and 0.6, with contrast ratios that turn from red to green at 0.6"
         caption: >-
           Interpolating the colors to find the right level of contrast for the
           patterns.
@@ -108,7 +108,7 @@ sections:
     images:
       - image: /images/projects/ShippedPattern-1.png
         sound: false
-        alt: "Placeholder: result or shipped product"
+        alt: "Shipped Workday bubble chart, Profitability by Region and Policy Type, with dotted fill patterns on each bubble"
         caption: The shipped pattern library.
         size: full
   - heading: Accessible Patterns Shipped in the Workday Platform
