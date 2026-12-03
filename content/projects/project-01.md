@@ -53,19 +53,17 @@ sections:
           existing diagram.
         size: text-half
   - heading: Design a New Process Map
-    text: >+
+    text: >-
       To facilitate the discussion, I designed a new map with swimlanes for each
       team involved in campaign creation. This made it easier to follow the
-      campaign creation process and identify gaps in communication with the
-      customer.
+      campaign creation process and identify gaps in customer communication.
 
 
       > *Kiera is a great design partner. She created a framework to help us map
       the merchant’s journey and identify pain points, gaps, and opportunities.
       We used the journey to facilitate conversations with our product partners
-      and connect them to the merchant experience. -S. Colwell, JPMorgan Chase
+      and connect them to the merchant experience. – S. Colwell, JPMorgan Chase
       Content Designer*
-
     images:
       - image: /images/projects/Service_Poster-1.png
         sound: false
