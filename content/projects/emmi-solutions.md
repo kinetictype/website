@@ -1,14 +1,15 @@
 ---
-title: "Healthcare Software Documentation"
-tagline: "Mapping how a healthcare software program gets made."
+title: Healthcare Software Documentation
+tagline: Mapping how a healthcare software program gets made.
 client: Emmi Solutions
 role: Interface and information graphics designer
 timeline: 2007–2008
 goals: >-
-  As Emmi Solutions was developing partnerships, one question kept coming up: how is the software produced? The lead engineer was leaving the company, so he
+  As Emmi Solutions was developing partnerships, one question kept coming up:
+  how is the software produced? The lead engineer was leaving the company, so he
   could no longer field questions. We needed documentation.
 outcome: >-
-  Across User Interface work and marketing materials,  I mapped out the lead
+  Across user interface work and marketing materials, I mapped out the lead
   engineer's understanding of the process and shared the visualization
   company-wide.
 responsibilities: Visual Design, Interface Design, Design System management
@@ -24,7 +25,7 @@ description: >-
   Documenting how Emmi Solutions produced its patient education programs, and
   restructuring the Schedule an Emmi screen in Emmi Manager.
 cover: /images/logos/emmi.svg
-cover_alt: "Emmi Solutions logo"
+cover_alt: Emmi Solutions logo
 drawer_image: /images/projects/NEW_Emmi_process_diagram-1.png
 drawer_image_alt: Emmi Solutions new program process diagram
 drawer_whole: false
