@@ -92,7 +92,7 @@ sections:
         alt: "Placeholder: a challenge and how you solved it"
         caption: Small feature fixes before design joined the product triad.
         size: text-half
-  - heading: Building our Line-of-Business Components
+  - heading: Building Our Line-of-Business Components
     text: >-
       I worked across the organization to learn from more mature design teams,
       such as Chase Travel, about how they managed product deployments. Then, I
