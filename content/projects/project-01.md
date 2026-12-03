@@ -43,14 +43,14 @@ sections:
       The existing map the Marketing team used to describe the Campaign Creation
       Process was limited. Through discussion, we learned that external partners
       and teams at Chase were involved in creating the campaign, but they were
-      left out of the existing map. 
+      left out of the existing map.
     images:
       - image: /images/projects/02_Process_ServiceDesign-2.png
         sound: false
         alt: Existing map from marketing was limited
         caption: >-
-          As I understood the space, I began with identifying categories from
-          the existing diagram.
+          As I understood the space, I began by identifying categories from the
+          existing diagram.
         size: text-half
   - heading: Design a New Process Map
     text: >+
