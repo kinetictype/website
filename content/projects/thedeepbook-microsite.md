@@ -1,11 +1,10 @@
 ---
 title: The Deep Book Microsite
-tagline: Bringing deep-sea creatures to life online by designing a microsite to
-  market a book.
+tagline: >-
+  Bringing deep-sea creatures to life online by designing a microsite to market
+  a book.
 client: "University of Chicago Press "
 role: Motion graphics designer
-goals: "Placeholder: the customer and business goal."
-outcome: "Placeholder: what you eventually designed."
 responsibilities: Storyboard, animation, layout, and collaboration with sound design.
 team: The marketing team and Iroro Orife, a talented sound designer.
 website: https://bit.ly/4jIWREn
@@ -39,13 +38,16 @@ sections:
     images:
       - video: /images/projects/thedeepbook/thedeepbook-loop.mp4
         sound: true
-        alt: "Animated intro of TheDeepBook.org microsite (2007): deep-sea creatures
-          from the book The Deep by Claire Nouvian"
-        caption: Animated microsite of deep-sea creatures from the book The Deep by
+        alt: >-
+          Animated intro of TheDeepBook.org microsite (2007): deep-sea creatures
+          from the book The Deep by Claire Nouvian
+        caption: >-
+          Animated microsite of deep-sea creatures from the book The Deep by
           Claire Nouvian
         size: full
   - heading: Learnings
-    text: It was an honor to work on this creation with the largest and one of the
+    text: >-
+      It was an honor to work on this creation with the largest and one of the
       oldest university presses in North America. Working with this team helped
       me refine the pacing and sequencing of objects to make it as smooth as
       possible.
