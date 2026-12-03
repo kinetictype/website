@@ -6,8 +6,8 @@ tagline: >-
 client: "University of Chicago Press "
 role: Motion Graphics Designer
 goals: >-
-  Create a digital representation on a microsite to promote the release of a new
-  book.
+  Market the book, The Deep, with a microsite that brings its deep-sea creatures
+  to life.
 outcome: >-
   Using static images, I created an animated version with kinetic typography and
   sound.
