@@ -1,11 +1,13 @@
 ---
 title: San Francisco Panorama
-tagline: Illustrating a real-estate exposé for McSweeney's Panorama, a limited
-  edition newspaper.
+tagline: >-
+  Illustrating a real-estate exposé for McSweeney's Panorama, a limited edition
+  newspaper.
 client: McSweeney's
 role: Illustrator
 timeline: November 2009
-goals: Illustrate Richard Parks's two-page article about the Lembi Group's San
+goals: >-
+  Illustrate Richard Parks's two-page article about the Lembi Group's San
   Francisco real estate holdings, in drawings reminiscent of the style of
   buildings of 1910.
 outcome: Drawings of more than 100 Lembi properties, made from photographs.
@@ -18,8 +20,9 @@ section: work
 start_year: 2009
 featured: false
 hidden: false
-description: Ink drawings of more than 100 Lembi Group properties for a
-  real-estate exposé in McSweeney's San Francisco Panorama.
+description: >-
+  Ink drawings of more than 100 Lembi Group properties for a real-estate exposé
+  in McSweeney's San Francisco Panorama.
 cover: /images/logos/McSweenys-chair.svg
 drawer_image: /images/projects/coverfullSpread02-1200.jpg
 drawer_image_alt: The San Francisco Panorama spread with illustrations of Lembi properties
@@ -27,9 +30,10 @@ drawer_whole: false
 prototype_size: half
 sections:
   - heading: A newspaper, and an exposé
-    text: One of its stories was Richard Parks's two-page article about the Lembi
-      Group, a family-owned company that had acquired a large share of San
-      Francisco's rent-controlled apartment buildings. The article needed to
+    text: >-
+      One of the Panorama's stories was Richard Parks's two-page article about
+      the Lembi Group, a family-owned company that had acquired a large share of
+      San Francisco's rent-controlled apartment buildings. The article needed to
       convey the scale of the Lembi holdings. My job was to illustrate the
       properties.
     images:
@@ -38,29 +42,34 @@ sections:
         alt: Ink drawing of 1945 Hyde Street, a building with arched doorways
         size: half-text
   - heading: Drawing every building
-    text: "My goal was to let readers see the holdings, building by building, in a
+    text: >-
+      My goal was to let readers see the holdings, building by building, in a
       style that reflects the era when these properties were built. When drawing
       more than 100 Lembi properties, I time-traveled to 1910 as I brought them
-      to ink. "
+      to ink. 
     images:
       - image: /images/projects/01_panorama-spread2-1.png
         sound: false
         size: full
   - heading: From photographs to the page
-    text: Working from photographs, I simplified each facade to its essential lines,
+    text: >-
+      Working from photographs, I simplified each facade to its essential lines,
       preserving the details that make each building recognizable, such as bay
       windows, cornices, and fire escapes. The page designer then placed and
       colored the drawings around the article.
     images:
       - image: /images/projects/04_building-3.png
         sound: false
-        alt: Ink drawing of 814 California Street, with bay windows and a fire escape
+        alt: >-
+          Ink drawing of 814 California Street, with bay windows and a fire
+          escape
         size: third-text
       - image: /images/projects/05_building-4.png
         sound: false
         size: third-text
   - heading: Contributing to a Unique Team
-    text: McSweeney's is an icon of the Bay Area. It was a great experience to get a
+    text: >-
+      McSweeney's is an icon of the Bay Area. It was a great experience to get a
       peek into their world while contributing to this inspiring project. The
       work was also cited on snd.org, the site of the Society for News Design.
 ---
