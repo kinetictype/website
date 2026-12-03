@@ -14,9 +14,8 @@ cover_alt: Slide from Charts and Graphs talk
 ---
 Cascade SF is an organization that mentors junior designers and provides inspirational talks about the industry.
 
-### Charts and Graphs  
-Gives people an overview of the world of charts and graphs and how to begin exploring them.
+### Charts and Graphs
 
-<iframe src="https://player.vimeo.com/video/1236996792?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" width="800" height="600" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="_ChartsTalk"></iframe>
+**The talk gives** people an overview of the world of charts and graphs and how to begin exploring them.
 
-It was an honor to participate in this event and discuss elements of data visualization with an engaging crowd.
+It was an honor to participate in this event and discuss data visualization with an engaged audience.
