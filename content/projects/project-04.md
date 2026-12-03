@@ -70,7 +70,7 @@ sections:
       - image: /images/projects/hybrid_Sketch04.png
         sound: false
         alt: Hybrid Cloud
-        caption: While discussing the story with the Analyst, I would draw ideas.
+        caption: While discussing the story with the analyst, I would draw ideas.
         size: half-text
       - image: /images/projects/hybrid_Sketch03.png
         sound: false
