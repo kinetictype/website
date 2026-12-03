@@ -4,7 +4,13 @@ tagline: >-
   Bringing deep-sea creatures to life online by designing a microsite to market
   a book.
 client: "University of Chicago Press "
-role: Motion graphics designer
+role: Motion Graphics Designer
+goals: >-
+  Create a digital representation on a microsite to promote the release of a new
+  book.
+outcome: >-
+  Using static images, I created an animated version with kinetic typography and
+  sound.
 responsibilities: Storyboard, animation, layout, and collaboration with sound design.
 team: The marketing team and Iroro Orife, a talented sound designer.
 website: https://bit.ly/4jIWREn
