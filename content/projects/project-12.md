@@ -14,7 +14,7 @@ outcome: >-
   Converted a product strategy into a visual framework for a shipped analytics
   platform.
 responsibilities: Product design and strategy management through shipped iterations.
-team: I worked with a business analyst, a product manager, and development teams.
+team: I worked with a Business Analyst, a product manager, and development teams.
 categories:
   - UX/UI Design
 years: 2018–2019
@@ -33,7 +33,7 @@ sections:
   - heading: Decipher the Vision
     text: >-
       I wore both product manager and designer hats while discovering People
-      Analytics for Workday. Initially, I worked directly with a business analyst to decipher his vision. As we talked, I extracted personas,
+      Analytics for Workday. Initially, I worked directly with a Business Analyst to decipher his vision. As we talked, I extracted personas,
       their characteristics, and mental models from the story and defined them.
       This helped us understand who we were building this platform for.
     images:
@@ -41,7 +41,7 @@ sections:
         sound: false
         alt: Personas
         caption: >-
-          Defining the personas was the first step in realizing the vision of the business analyst.
+          Defining the personas was the first step in realizing the vision of the Business Analyst.
         size: half-text
   - heading: Building a Platform for People Analytics
     text: >-
@@ -127,4 +127,4 @@ sections:
       this framework, and it became a core offering and the foundation for new
       products and services for Workday Analytics.
 ---
-This ambitious project began by translating a business analyst's vision into personas, a storyboard, and ultimately an interactive dashboard platform using AI to surface people analytics from Workday data and non-Workday data.
+This ambitious project began by translating a Business Analyst's vision into personas, a storyboard, and ultimately an interactive dashboard platform using AI to surface people analytics from Workday data and non-Workday data.
