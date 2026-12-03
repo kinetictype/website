@@ -1,17 +1,20 @@
 ---
 title: Redesign of Fitbit Help
-tagline: Redesign of Fitbit customer support to encourage users to use the
+tagline: >-
+  Redesign of Fitbit customer support to encourage customers to use the
   self-service platform instead of calling.
 client: Fitbit
 role: UX Design Lead
 timeline: "2017"
-goals: Help customers find answers on help.fitbit.com instead of calling Fitbit,
+goals: >-
+  Help customers find answers on help.fitbit.com instead of calling Fitbit,
   giving them a better experience while reducing the number of calls to the call
   center.
-outcome: A mobile-first, responsive help site built on a new, metrics-driven
-  navigation system, documented through scenario flows and a system map. The
-  Help team and extended stakeholders received it positively, but the CMS
-  upgrade was put on hold, and the redesign did not move forward.
+outcome: >-
+  A mobile-first, responsive help site built on a new, metrics-driven navigation
+  system, documented through scenario flows and a system map. The Help team and
+  extended stakeholders received it positively, but the CMS upgrade was put on
+  hold, and the redesign did not move forward.
 responsibilities: UX Design, research synthesis, framework, and vision.
 team: Worked directly with three stakeholders and a program manager.
 categories:
@@ -22,9 +25,9 @@ section: work
 start_year: 2017
 featured: false
 hidden: false
-description: Redesigning help.fitbit.com as a self-service platform, using a
-  service blueprint, support metrics, and mobile-first design to reduce support
-  calls.
+description: >-
+  Redesigning help.fitbit.com as a self-service platform, using a service
+  blueprint, support metrics, and mobile-first design to reduce support calls.
 cover: /images/logos/fitbit.svg
 cover_alt: Fitbit logo
 drawer_image: /images/projects/thumbs/fitbit.webp
@@ -34,7 +37,8 @@ top_image_alt: Service blueprint and ecosystem/system map, Responsive, mobile-fi
 prototype_size: half
 sections:
   - heading: How might we create a self-service platform?
-    text: The Fitbit support site drew about 1.5 million visitors a month, most
+    text: >-
+      The Fitbit support site drew about 1.5 million visitors a month, most
       searching for answers to specific issues. Yet most visitors who filed a
       support case had never used self-service. We believed that if people could
       find help on the website, fewer would need to call Fitbit. I had to
@@ -43,42 +47,49 @@ sections:
       - image: /images/projects/01_Improved_service-blueprint.png
         sound: false
         alt: "Map of the Fitbit self-service ecosystem "
-        caption: A service blueprint to align three teams showing how customers reach
+        caption: >-
+          A service blueprint to align three teams showing how customers reach
           help, the community forums, product care, how-to videos, and contact
           support
         size: half-text
   - heading: Let the metrics show what customers need
-    text: "Fitbit had a mature product design team, yet customer service lacked a
+    text: >-
+      Fitbit had a mature product design team, yet customer service lacked a
       design presence. I consulted with three stakeholders from the User
       Authentication, Community Forum, and Help teams, each with a very
       different view of what to prioritize. To align them, I mapped the user
       journey for how customers reached help. The map unified our efforts and
-      clarified requirements for the first design phase. "
+      clarified requirements for the first design phase. 
     images:
       - image: /images/projects/project-05-fitbit/02_email-issues-chart.png
         sound: false
-        alt: Bar chart of issues reported when customers contact support through email,
-          led by Damaged, Other, Syncing, and Battery
-        caption: Damaged devices led the issues customers chose when they emailed
+        alt: >-
+          Bar chart of issues reported when customers contact support through
+          email, led by Damaged, Other, Syncing, and Battery
+        caption: >-
+          Damaged devices led the issues customers chose when they emailed
           support.
         size: text-half
   - heading: Finding order in the research
-    text: "On the existing platform, customers who couldn't find an answer had to
+    text: >-
+      On the existing platform, customers who couldn't find an answer had to
       complete a multi-step questionnaire before they could call for help. My
       goal was to direct them to the right article before they reached that
       point. How might we help customers narrow their search quickly without
       contacting support? Fitbit had a large amount of quantitative data on how
       people used the site, so the research started there: support email data,
-      site analytics, and heatmaps. "
+      site analytics, and heatmaps. 
     images:
       - image: /images/projects/heatMaps-1.png
         sound: false
         alt: Heatmaps
-        caption: Heatmaps revealed users wanted to contact support, learn how to use
+        caption: >-
+          Heatmaps revealed users wanted to contact support, learn how to use
           their tracker, and search.
         size: half-text
   - heading: Bridging customer support and product design
-    text: "To make sense of the data, I took over an underused conference room and
+    text: >-
+      To make sense of the data, I took over an underused conference room and
       brought all the pieces together in one place to track the elements I was
       working with: existing research, over 200 articles, and personas. After
       identifying the key pain points in the current experience, I quickly
@@ -86,19 +97,21 @@ sections:
       identify a tracker, search, and reach the community. After the first
       month, I joined forces with the Product Team for feedback. The critique
       sessions bridged gaps between teams and improved relationships, and the
-      cross-team meetings continued beyond this effort. "
+      cross-team meetings continued beyond this effort. 
     images:
       - image: /images/projects/project-05-fitbit/05_sketch-review-wall.jpg
         sound: false
         alt: wireframes covered in colored sticky notes
-        caption: Feedback from other teams on the first wireframes, one sticky note at a
-          time.
+        caption: >-
+          Feedback from other teams on the first wireframes, one sticky note at
+          a time.
         size: full
       - sound: false
         alt: War room with research, articles, and room for critique.
         size: full
   - heading: Designing mobile first
-    text: Metrics showed that most people accessed help on their phones while on the
+    text: >-
+      Metrics showed that most people accessed help on their phones while on the
       go, so I took a mobile-first approach and then designed the desktop
       experience as well. The new navigation starts with the customer's issue,
       then their product and device, with search, live chat, popular articles,
@@ -111,12 +124,14 @@ sections:
         size: half
       - image: /images/projects/project-05-fitbit/help-fitbit-prototype.svg
         sound: false
-        alt: Interactive prototype of the redesigned help.fitbit.com on an iPhone,
+        alt: >-
+          Interactive prototype of the redesigned help.fitbit.com on an iPhone,
           playing the Allie, Josh and Susan scenarios in turn
         caption: The prototype plays each persona's scenario. Tap the phone to explore.
         size: half
   - heading: A system map
-    text: The new designs and overall user experience were well received by the Help
+    text: >-
+      The new designs and overall user experience were well received by the Help
       team and the broader stakeholder group. I compiled the artifacts into a
       presentation for the team. Ultimately, due to competing priorities, Fitbit
       put the CMS upgrade initiative on hold, and the project did not move
@@ -125,11 +140,13 @@ sections:
       - image: /images/projects/06_NEWsystem-map.png
         sound: false
         alt: "System map "
-        caption: The system map connected every screen of help.fitbit.com, the community
-          forums, and the logged-in experience.
+        caption: >-
+          The system map connected every screen of help.fitbit.com, the
+          community forums, and the logged-in experience.
         size: full
   - heading: What carried forward
-    text: Although the redesign did not ship, a few things outlasted it. Mapping the
+    text: >-
+      Although the redesign did not ship, a few things outlasted it. Mapping the
       customer journey gave three teams with competing priorities a shared
       picture to work from. Reaching out to the product team also initiated
       cross-team meetings focused on product onboarding, which continued long
