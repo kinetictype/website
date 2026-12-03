@@ -1,6 +1,6 @@
 ---
 title: Flipshare for Android
-tagline: "Developed a custom Android user interface for the Flipshare application."
+tagline: Developed a custom Android user interface for the Flipshare application.
 client: Flip Video
 role: UX Designer
 timeline: 2009–2010
@@ -10,10 +10,10 @@ outcome: >-
   and viewing videos. I also designed the drawer feature for the Android phone.
   I visualized aspects of how the application works to communicate clearly
   within the team.
-responsibilities: "I worked on interaction design and concept design."
+responsibilities: I worked on interaction design and concept design.
 team: >-
-  Reported to Cisco's principal UX designer and worked with a product manager
-  to review requirements.
+  Reported to Cisco's principal UX designer and worked with a product manager to
+  review requirements.
 categories:
   - UX/UI Design
 years: "2010"
@@ -34,11 +34,12 @@ sections:
   - heading: Documenting for Understanding
     text: >-
       I began by auditing the existing app and competing apps, then documented
-      the system we were working with. While working with the principal designer, I would visualize how aspects of the software worked.
+      the system we were working with. While working with the principal
+      designer, I would visualize how aspects of the software worked.
     images:
       - image: /images/projects/01_NEWuse-case-diagram.png
         sound: false
-        alt: "Use-case diagrams"
+        alt: Use-case diagrams
         caption: >-
           Use-case diagrams, based on interviews, show five ways people share
           videos through channels.
@@ -53,14 +54,17 @@ sections:
       adding to a playlist, and viewing video.
     images:
       - image: /images/projects/flipshare-favorite.gif
-        alt: "Flipshare Android prototype: tapping the star in a channel's action bar adds a video to Favorites and keeps the icon highlighted"
         sound: false
+        alt: >-
+          Flipshare Android prototype: tapping the star in a channel's action
+          bar adds a video to Favorites and keeps the icon highlighted
         size: text-half
   - heading: A Drawer of Actions
     text: >-
-      With the engineers at Flip, I designed a sliding drawer that hadn't existed before. An action bar slides open from a handle on each video in a
-      channel, so every action is one tap away. When the action completes, a confirmation such as "Added to Favorites" appears in the
-      drawer.
+      With the engineers at Flip, I designed a sliding drawer that hadn't
+      existed before. An action bar slides open from a handle on each video in a
+      channel, so every action is one tap away. When the action completes, a
+      confirmation such as "Added to Favorites" appears in the drawer.
     images:
       - video: /images/projects/flipshare-channels-drawer.mp4
         sound: false
@@ -117,4 +121,4 @@ sections:
       - sound: false
         size: full
 ---
-Before our mobile phones had video, a booming company called Flip existed. These tiny devices were the size of a cigarette box. Flip cameras recorded video and could plug into your laptop to download videos for sharing. Flipshare was the software application that let you share and favorite your videos. I joined the team to design the Android app that would sync with the desktop app.
+Before our mobile phones had video, a booming company called Flip existed. These tiny cameras were the size of a cigarette box. Flip cameras recorded video and could plug into your laptop to download videos for sharing. Flipshare was the software application that let you share and favorite your videos. I joined the team to design the Android app that would sync with the desktop app.
