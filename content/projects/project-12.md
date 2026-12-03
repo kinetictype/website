@@ -51,7 +51,7 @@ sections:
         sound: false
         alt: Storyboard
         caption: >-
-          Building the personas and storyboarding were building blocks for the framework for this product.
+          Building the personas and storyboarding were building blocks for this product's framework.
         size: text-half
   - heading: Delineating the Flow
     text: >-
@@ -74,14 +74,6 @@ sections:
       top of the existing Workday Discovery Boards Platform. I discussed
       capabilities with the product owner and sketched preliminary wireframes to
       document how the application would work.
-
-
-
-
-      &nbsp;
-
-
-      &nbsp;
     images:
       - image: /images/projects/people-analytics-browser-prototype.svg
         sound: false

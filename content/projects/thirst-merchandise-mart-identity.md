@@ -42,7 +42,7 @@ sections:
     images:
       - image: /images/projects/01_NEWblock-letter-variations.png
         sound: false
-        alt: blocks, and block options
+        alt: Blocks and block options
         caption: >-
           Each word becomes a block in proportion to its letters, and each block
           can lie flat or stand up.

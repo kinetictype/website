@@ -82,7 +82,7 @@ sections:
         sound: false
         alt: Design system colors
         caption: >-
-          Documented the colors and typography in the Library with the rest of
+          Documented the colors and typography in the library with the rest of
           the components in the Developer Portal.
         size: text-half
   - heading: Led a Migration of Components

@@ -40,7 +40,7 @@ sections:
     images:
       - image: /images/projects/artInstitute_o-1.png
         sound: false
-        alt: Newspaper image of the expansion of The Art Institute of Chicago.
+        alt: Newspaper image of the expansion of the Art Institute of Chicago.
         caption: Page-one story on the expansion of the Art Institute of Chicago.
         size: half-text
   - heading: Instilling Discipline

@@ -39,8 +39,7 @@ sections:
         size: half-text
   - heading: Revealing the Process
     text: >-
-      The existing map the Marketing team used to describe the Campaign Creation
-      Process was limited. Through discussion, we learned that external partners
+      The existing map the Marketing team used to describe the Campaign Creation process was limited. Through discussion, we learned that external partners
       and teams at Chase were involved in creating the campaign, but they were
       left out of the existing map.
     images:

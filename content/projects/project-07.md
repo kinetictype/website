@@ -53,7 +53,7 @@ sections:
         sound: false
         alt: Concept diagram of the girl currency
         caption: >-
-          A high-level look at the girl currency economy; for every action a
+          A high-level look at the girl currency economy: for every action a
           girl takes, part of its value goes to NGOs and the rest goes to her.
         size: half-text
   - heading: Exploring How Girl Currency Could Work

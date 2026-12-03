@@ -38,10 +38,10 @@ sections:
     images:
       - video: /images/projects/StreamingVideo05_GoldmanSans-1.mp4
         sound: false
-        alt: Streaming Video Options Overwhelm Customers
+        alt: Streaming Video Options Overwhelm Consumers
         caption: >-
           The interactivity in Streaming Video Options was a great example of
-          the capabilities of the media.
+          the capabilities of the medium.
         size: half-text
   - heading: Surfacing an Underdeveloped Craft
     text: >-
