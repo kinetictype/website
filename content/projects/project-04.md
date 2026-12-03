@@ -77,8 +77,8 @@ sections:
         text: >+
           I enjoyed the autonomy to design and develop an interactive graphic
           independently after collaborating on the right direction. Goldman
-          Sachs Research provides cutting-edge thought leadership across over
-          3,000 securities and over 45 economies in every major market; it was
+          Sachs Research provides cutting-edge thought leadership across more than
+          3,000 securities and more than 45 economies in every major market; it was
           an honor to help communicate it. 
 
   - heading: Opportunity to Clarify Complexity
@@ -112,7 +112,7 @@ sections:
   - heading: Working at Goldman Sachs
     text: >-
       I enjoyed being part of a group of thinkers who helped clients read the
-      road ahead. Designing and developing SVG graphics while collaborating with
+      road ahead. Designing and developing SVGs while collaborating with
       Managing Directors in the bank's Research arm was highly rewarding.
 ---
 Goldman Sachs was committed to providing interactive graphics for Investment Research stories to add value to insights and analysis across the equity, fixed income, currency, and commodities markets. I joined the firm to build engaging interactive data stories for the research portal during a global pandemic. I consulted with Managing Directors across the department, then designed and developed several interactive graphics throughout the year. 
