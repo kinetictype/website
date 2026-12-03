@@ -1,6 +1,8 @@
 ---
 title: Redesign of Fitbit Help
-tagline: "Redesign of Fitbit customer support to encourage customers to use the self-service platform instead of calling."
+tagline: >-
+  Redesign of Fitbit customer support to encourage customers to use the
+  self-service platform instead of calling.
 client: Fitbit
 role: UX Design Lead
 timeline: "2017"
@@ -44,10 +46,11 @@ sections:
     images:
       - image: /images/projects/01_Improved_service-blueprint.png
         sound: false
-        alt: "Map of the Fitbit self-service ecosystem"
+        alt: Map of the Fitbit self-service ecosystem
         caption: >-
           A service blueprint to align three teams showing how customers reach
-          help, the community forums, product care, how-to videos, and contact support.
+          help, the community forums, product care, how-to videos, and contact
+          support.
         size: half-text
   - heading: Let the Metrics Show What Customers Need
     text: >-
@@ -136,7 +139,7 @@ sections:
     images:
       - image: /images/projects/06_NEWsystem-map.png
         sound: false
-        alt: "System map"
+        alt: System map
         caption: >-
           The system map connected every screen of help.fitbit.com, the
           community forums, and the logged-in experience.
@@ -149,4 +152,4 @@ sections:
       cross-team meetings focused on product onboarding, which continued long
       after this project ended.
 ---
-Design a vision for [help.fitbit.com](http://help.fitbit.com) as a self-service platform to reduce incoming support calls. I bridged customer support and product design and began collaborating with the onboarding team. I met with stakeholders, created a service blueprint, conducted a site audit, and proposed a new, metrics-driven navigation approach. 
+I designed a vision for [help.fitbit.com](http://help.fitbit.com) as a self-service platform to reduce incoming support calls. I bridged customer support and product design and began collaborating with the onboarding team. I met with stakeholders, created a service blueprint, conducted a site audit, and proposed a new, metrics-driven navigation approach.
