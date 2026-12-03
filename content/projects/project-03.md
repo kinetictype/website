@@ -1,8 +1,8 @@
 ---
 title: "Increased Engagement in Business Banking "
 tagline: >-
-  Introduced a tab structure to the platform that resulted in an increase of
-  400% user engagement.
+  Introduced a tab structure to the platform that resulted in a 400% increase in
+  user engagement.
 client: JPMorgan Chase
 role: UX Design Lead
 timeline: "2022"
