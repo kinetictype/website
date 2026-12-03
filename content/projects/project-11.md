@@ -70,10 +70,8 @@ sections:
         size: half-text
   - heading: Working Within Tight Deadlines Daily
     text: >+
-      For a visual journalist, the day begins at noon and ends once the paper is
-      sent to print. The paper is unique in its omnipresent, ongoing momentum. I
-      enjoyed the rhythm. It is a constant cycle of feedback and collaboration,
-      which makes the work great. I quickly learned my limits so I could meet
+      For a visual journalist, the day began at noon and ended once the paper was sent to print. The paper was unique in its omnipresent, ongoing momentum. I
+      enjoyed the rhythm. It was a constant cycle of feedback and collaboration, which made the work great. I quickly learned my limits so I could meet
       deadlines. Unfortunately, that meant that sometimes an idea could be
       great, but time constraints required a simpler solution.
 

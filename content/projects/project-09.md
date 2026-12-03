@@ -56,7 +56,7 @@ sections:
         alt: Before image of Workday chart Patterns that lacked logic.
         caption: >-
           The developer made an attempt to design patterns, and I provided
-          guidance on a way to implement patterns.
+          guidance on a way to implement them.
         size: text-half
   - heading: Exploring Spatial Density
     text: >+
@@ -125,7 +125,6 @@ sections:
       accessibility across the platform, making it easier for a wider range of
       individuals to navigate and interact with charts in the Workday
       enterprise. The patterns shipped, met usability and contrast standards,
-      and were incorporated into the design system. The project was well
-      received and improved accessibility across the platform.
+      and were incorporated into the design system. The project was well received.
 ---
 When I joined the company, Workday Analytics was replacing the current visualization library with one capable of handling larger volumes of data. Over two months, I audited the current framework, conceptualized a pattern-based approach, implemented the designs, and tested the patterns internally. Accessibility is the ethically right thing to do. I was thrilled to have the opportunity to contribute to this feature.
