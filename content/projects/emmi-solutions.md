@@ -1,6 +1,6 @@
 ---
 title: " Healthcare Software Documentation"
-tagline: Mapping how a healthcare software program gets made.
+tagline: "A map of how a healthcare software program gets made."
 client: Emmi Solutions
 role: Interface and information graphics designer
 timeline: 2007–2008

@@ -1,6 +1,6 @@
 ---
 title: Service Design Reveals Insights
-tagline: Utilized a Service Blueprint to Enhance the Campaign Creation Process
+tagline: "A service blueprint that improved the campaign creation process."
 client: JPMorgan Chase
 role: UX Design Lead
 timeline: 2021–2023

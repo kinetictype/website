@@ -1,8 +1,6 @@
 ---
 title: Redesign of Fitbit Help
-tagline: >-
-  Redesign of Fitbit customer support to encourage customers to use the
-  self-service platform instead of calling.
+tagline: "A self-service redesign of Fitbit Help to reduce support calls."
 client: Fitbit
 role: UX Design Lead
 timeline: "2017"

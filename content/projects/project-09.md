@@ -1,6 +1,6 @@
 ---
 title: Chart Accessibility for Workday
-tagline: Providing accessibility to Workday's charts.
+tagline: "Accessible fill patterns and colors for Workday's charts."
 client: Workday
 role: UI Designer
 timeline: "2018"

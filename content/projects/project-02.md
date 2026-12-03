@@ -1,8 +1,6 @@
 ---
 title: Apiture Developer Portal
-tagline: >-
-  Designed features for the Developer Portal and created a design system
-  library.
+tagline: "New Developer Portal features and a design system library."
 client: Apiture
 role: UX Designer
 timeline: "2025"

@@ -1,8 +1,6 @@
 ---
 title: Interactive Visualization Designer
-tagline: >-
-  Created interactive graphic displays to help analysts visualize stories for
-  the Goldman Sachs Research Portal.
+tagline: "Interactive graphics that helped analysts tell stories on the Goldman Sachs Research Portal."
 client: Goldman Sachs
 role: Interactive Visualization Designer
 timeline: 2019–2021

@@ -1,6 +1,6 @@
 ---
 title: Flipshare for Android
-tagline: Develop a custom Android user interface for the Flipshare application.
+tagline: "A custom Android interface for the Flipshare app."
 client: Flip Video
 role: UX Designer
 timeline: 2009–2010

@@ -1,8 +1,6 @@
 ---
 title: UserTesting Competitive Benchmarking
-tagline: >-
-  A visual way for executives to compare their product's UX against their
-  competitors' over time. 
+tagline: "An interactive tool for executives to benchmark their UX against competitors."
 client: UserTesting.com
 role: UX and Data Visualization Design Lead
 goals: >-

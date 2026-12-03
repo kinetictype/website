@@ -1,8 +1,6 @@
 ---
 title: AI + People Analytics
-tagline: >-
-  Conceptualized and built a platform that surfaced data for an AI-powered
-  product.
+tagline: "A platform framework for an AI-powered people analytics product."
 client: Workday Analytics
 role: Product designer, strategy through shipped iteration.
 timeline: 2018–2019
