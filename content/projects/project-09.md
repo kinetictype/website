@@ -7,7 +7,8 @@ timeline: "2018"
 goals: Design a pattern library to support people with color blindness.
 outcome: >-
   A pattern system built from basic elements, tuned for density in small spaces.
-  I met accessibility standards by interpolating colors to meet contrast levels.
+  I met accessibility standards by interpolating colors to reach the required
+  contrast.
 responsibilities: Visual design, research, exploration, prototyping, and recommendations.
 team: A charting developer and the design systems team.
 categories:
