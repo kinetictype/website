@@ -94,9 +94,6 @@ sections:
         alt: >-
           Scrollable prototype of the competitive benchmarking report for
           Verizon, shown in a browser window
-        caption: >-
-          Placeholder: describe the design shown here and the decisions behind
-          it.
         size: half
       - image: /images/projects/project-13/usertesting-browser-prototype-heatmap.svg
         sound: false
