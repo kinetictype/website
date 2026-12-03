@@ -23,7 +23,7 @@ start_year: 2024
 featured: true
 featured_order: 1
 hidden: false
-description: Developer portal, Tool based design, engineering and design tools
+description: "Designing Developer Portal features and a component design system library for Apiture, a banking platform that powers small community banks."
 cover: /images/logos/Reset password_mock.png
 cover_alt: "Apiture Developer Portal My Test Customers screen with a reset password prompt, shown on a laptop"
 drawer_image_alt: Apiture Developer Portal Test Customers

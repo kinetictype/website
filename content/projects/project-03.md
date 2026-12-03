@@ -26,7 +26,7 @@ start_year: 2021
 featured: true
 featured_order: 3
 hidden: false
-description: Increase Engagement, Dashboard Design, Design system
+description: "Redesigning the Chase for Business Customer Insights dashboard with a tab structure and design system components, increasing user engagement by 400%."
 cover: /images/projects/thumbs/business-banking.webp
 cover_alt: JPMorgan Chase
 drawer_whole: false

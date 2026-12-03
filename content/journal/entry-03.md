@@ -6,9 +6,7 @@ excerpt: >-
   I gave a talk on charts and graphs to over 100 attendees at the Cascade SF
   event in downtown San Francisco.
 hidden: false
-description: >-
-  Talk, lecture, Data Storytelling, Data Design, Information Graphics,
-  Challenger Space Shuttle explosion
+description: "A talk on charts and graphs for over 100 attendees at Cascade SF in San Francisco, covering data storytelling and information graphics."
 cover: /images/journal/Screenshot 2026-10-19 at 13.07.25.png
 cover_alt: Slide from Charts and Graphs talk
 ---

@@ -24,10 +24,7 @@ section: work
 start_year: 2014
 featured: false
 hidden: false
-description: >-
-  Service design and an iPhone app concept for Girl Effect, a digital currency
-  that lets globally connected girls earn coins for actions that fund NGOs
-  supporting girls in developing countries.
+description: "Service design and an iPhone app concept for Girl Effect: a digital currency that lets girls earn coins for actions that fund NGOs supporting girls."
 cover: /images/logos/Girl_Effect_Primary_RGB_Maroon_1_1.svg
 cover_alt: Girl Effect logo
 drawer_image: /images/projects/NEWThumb.png

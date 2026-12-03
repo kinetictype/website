@@ -20,7 +20,7 @@ start_year: 2022
 featured: true
 featured_order: 2
 hidden: false
-description: Service Design, Business Banking
+description: "A service blueprint for JPMorgan Chase business banking that mapped the campaign creation process and revealed ways to increase merchant sign-ups."
 cover: /images/logos/ServicePoster.png
 cover_alt: Service Design JPMC
 drawer_whole: false

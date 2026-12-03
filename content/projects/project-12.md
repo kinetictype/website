@@ -20,7 +20,7 @@ section: work
 start_year: 2018
 featured: false
 hidden: false
-description: Placeholder description of project 12 for search engines and link previews.
+description: "Turning a Business Analyst's vision into personas, storyboards, and a dashboard framework for Workday's AI-powered People Analytics platform."
 cover: /images/logos/workdayColor.svg
 cover_alt: Workday
 drawer_image: /images/projects/thumbs/workday-people-analytics.webp

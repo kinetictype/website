@@ -20,7 +20,7 @@ section: work
 start_year: 2019
 featured: false
 hidden: false
-description: Placeholder description of project 04 for search engines and link previews.
+description: "Interactive SVG data visualizations for the Goldman Sachs Research Portal, designed and developed with Managing Directors to tell investment research stories."
 cover: /images/logos/goldman-sachs.svg
 cover_alt: Goldman Sachs logo
 drawer_image: /images/projects/thumbs/goldman-sachs.webp

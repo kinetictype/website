@@ -17,6 +17,7 @@ categories:
   - Design Systems
 years: 2018–2019
 section: work
+description: "Designing accessible chart fill patterns for Workday, using color interpolation to meet contrast standards for people with color blindness."
 start_year: 2018
 featured: false
 hidden: false

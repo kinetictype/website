@@ -18,7 +18,7 @@ section: work
 start_year: 2017
 featured: false
 hidden: false
-description: Data Visualization for competitive Benchmarking
+description: "An interactive data visualization tool for UserTesting that lets executives benchmark their product's UX against competitors over time."
 cover: /images/logos/user-testing-icon-svgrepo-com.svg
 cover_alt: UserTesting logo
 drawer_image: /images/projects/thumbs/usertesting.webp

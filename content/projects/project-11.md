@@ -21,7 +21,7 @@ section: work
 start_year: 2004
 featured: false
 hidden: false
-description: Visual Journalist, early interactive visualization
+description: "Daily print infographics and early interactive Flash graphics as a visual journalist at the Chicago Tribune, from breaking news to Lollapalooza maps."
 cover: /images/logos/chicago-tribune.svg
 cover_alt: Chicago Tribune logo
 drawer_image: /images/projects/THUMB_historyMuseum.png

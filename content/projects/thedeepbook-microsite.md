@@ -17,6 +17,7 @@ categories:
   - Visual & Motion
 years: "2007"
 section: work
+description: "An animated Flash microsite with kinetic typography and sound that brought the deep-sea creatures of The Deep to life for the University of Chicago Press."
 start_year: 2007
 featured: false
 hidden: false
