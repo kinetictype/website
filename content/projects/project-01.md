@@ -87,13 +87,12 @@ sections:
           identified the holistic process.
         size: text-half
   - heading: Themes of Opportunities
-    text: >+
+    text: >-
       ##### Viewing the project as a whole helped identify gaps, redundancies,
       and areas for improvement, promoting effective problem-solving and goal
       alignment. By mapping the journey and the broader scope of the
-      organization involved in launching the Campaign, the team had a clear view
+      organization involved in launching the campaign, the team had a clear view
       of where to focus.
-
     images:
       - image: /images/projects/image-asset_2-2.png
         sound: false
