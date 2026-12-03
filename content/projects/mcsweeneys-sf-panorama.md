@@ -1,6 +1,6 @@
 ---
 title: San Francisco Panorama
-tagline: "Ink illustrations for a real-estate exposé in McSweeney's Panorama."
+tagline: "Illustrating a real-estate exposé for McSweeney's Panorama, a limited-edition newspaper."
 client: McSweeney's
 role: Illustrator
 timeline: November 2009

@@ -1,6 +1,6 @@
 ---
 title: Epsilon Marketing Engine Tool
-tagline: "A system model that brought order to a complex marketing engine."
+tagline: "Bringing order to a complex marketing engine with a system model."
 client: Epsilon
 role: Product Designer and Product Manager
 timeline: "2015"

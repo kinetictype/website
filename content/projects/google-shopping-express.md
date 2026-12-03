@@ -1,6 +1,6 @@
 ---
 title: Google Express
-tagline: "Journey maps and wireframes for the Google Shopping Express Android app."
+tagline: "Designed the shopping experience journey and wireframes to build the Google Shopping Express Android app."
 client: Google/Fluid Agency
 role: UX Designer
 timeline: April 2013

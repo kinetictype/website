@@ -1,6 +1,6 @@
 ---
 title: Darwill BreezeWay Visual Explanation
-tagline: "A six-step visual explanation of Darwill's prepress process."
+tagline: "Explaining Darwill's prepress process in six steps."
 client: David James Group for Darwill
 role: Information Graphics Designer
 timeline: "2007"

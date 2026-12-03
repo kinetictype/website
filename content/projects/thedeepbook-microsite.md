@@ -1,6 +1,6 @@
 ---
 title: The Deep Book Microsite
-tagline: "An animated microsite that brought a book's deep-sea creatures to life."
+tagline: "Bringing deep-sea creatures to life online by designing a microsite to market a book."
 client: "University of Chicago Press "
 role: Motion Graphics Designer
 goals: >-

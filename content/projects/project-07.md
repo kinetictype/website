@@ -1,6 +1,6 @@
 ---
 title: Girl Effect iPhone App
-tagline: "A digital currency concept to fund NGOs that support girls in developing countries."
+tagline: "How Girl Effect could develop a digital currency to fund NGOs that support girls in developing countries."
 client: Nike Foundation, The Girl Effect
 role: Service Design Lead
 goals: >-
