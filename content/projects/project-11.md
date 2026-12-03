@@ -1,16 +1,20 @@
 ---
 title: Visual Journalist
-tagline: Built explanatory visualizations daily and early interactive graphics
-  in Flash, connecting the print paper and the ChicagoTribune.com.
+tagline: >-
+  Built explanatory visualizations daily and early interactive graphics in
+  Flash, connecting the print paper and the ChicagoTribune.com.
 client: Chicago Tribune Graphics
 role: Visual Journalist, Flash Animation
 timeline: 2004-2007
-goals: Create visual explanations of daily news, with occasional investigative
+goals: >-
+  Create visual explanations of daily news, with occasional investigative
   journalism stories.
-outcome: Created daily graphics for news stories and led the transition to
-  interactive graphics on ChicagoTribune.com.
-responsibilities: Daily, I created visual stories for the printed paper and
-  digital visual explanations for in-depth reporting on ChicagoTribune.com.
+outcome: >-
+  Created daily graphics for news stories and led the transition to interactive
+  graphics on ChicagoTribune.com.
+responsibilities: >-
+  Daily, I created visual stories for the printed paper and digital visual
+  explanations for in-depth reporting on ChicagoTribune.com.
 team: " Reporters, visualization artists, illustrators, page designers, and editors."
 categories:
   - Data Visualization
@@ -23,12 +27,13 @@ description: Visual Journalist, early interactive visualization
 cover: /images/logos/chicago-tribune.svg
 cover_alt: Chicago Tribune logo
 drawer_image: /images/projects/THUMB_historyMuseum.png
-drawer_image_alt: Hand drawn map of Lalapalooza festival map.
+drawer_image_alt: Hand-drawn map of the Lollapalooza festival.
 drawer_whole: false
 prototype_size: half
 sections:
   - heading: Every Day a New Adventure
-    text: Every day at the Chicago Tribune was a new adventure. Depending on the
+    text: >-
+      Every day at the Chicago Tribune was a new adventure. Depending on the
       news of the day, I worked on 2-3 small visualizations, or, if a breaking
       story broke, I collaborated with other artists to contribute to a larger
       data story that filled an entire page. At times, I worked on a page-one
@@ -42,7 +47,8 @@ sections:
         caption: The expansion of The Art Institute of Chicago's page-one story.
         size: half-text
   - heading: Instilling discipline
-    text: Visual journalism introduced me to ethical practices of accuracy and to
+    text: >-
+      Visual journalism introduced me to ethical practices of accuracy and to
       working within an established design system, all at a rapid pace. Knowing
       my work would be seen daily by 500,000 subscribers instilled a discipline
       I've maintained throughout my career.
@@ -50,11 +56,13 @@ sections:
       - image: /images/projects/lollapalooza_Fullpage.png
         sound: false
         alt: Lollapalooza festival map.
-        caption: The page designer took inspiration from my map icons for Lollapalooza
+        caption: >-
+          The page designer took inspiration from my map icons for Lollapalooza
           and it became a close collaboration.
         size: text-half
   - heading: Checks and Balances
-    text: One of my favorite things about working in the newspaper business is the
+    text: >-
+      One of my favorite things about working in the newspaper business is the
       number of eyes on my work. When a graphic was ready for print, it traveled
       through the newsroom and underwent several checks and balances to ensure
       accuracy.
@@ -77,22 +85,26 @@ sections:
       - image: /images/projects/ATT_Tribune.png
         sound: false
         alt: AT&T monopoly full circle
-        caption: This concept revealed itself through a discussion with myself, writers,
-          and page designers.
+        caption: >-
+          This concept revealed itself through a discussion with myself,
+          writers, and page designers.
         size: text-half
   - heading: Transition from print to digital
-    text: Eager to bring visual journalism to the digital realm, I learned Flash and
+    text: >-
+      Eager to bring visual journalism to the digital realm, I learned Flash and
       began producing feature stories and investigative journalism for
       ChicagoTribune.com
     images:
       - video: /images/projects/project-11-chicago-tribune/your-guide-to-tut.mp4
         sound: false
         alt: Tut Guide
-        caption: This was a feature print story that I turned into an interactive
+        caption: >-
+          This was a feature print story that I turned into an interactive
           experience.
         size: half-text
   - heading: Breaking news
-    text: One of the best feelings was being pulled into a breaking-news story and
+    text: >-
+      One of the best feelings was being pulled into a breaking-news story and
       surrounded by the paper's best minds.
     images:
       - image: /images/projects/08-11-06_SECURITY_3542-2.png
@@ -102,12 +114,14 @@ sections:
         size: full
       - image: /images/projects/lollapalooza_grapic-1.png
         sound: false
-        caption: I was inspired by pop-up books and how Grant Park was transformed by
+        caption: >-
+          I was inspired by pop-up books and how Grant Park was transformed by
           the festival. Keeping landmarks in sight when among a crowd in the
           middle of the city.
         size: full
   - heading: Working at the Chicago Tribune
-    text: I loved working at a large news organization. Not only was I surrounded by
+    text: >-
+      I loved working at a large news organization. Not only was I surrounded by
       a brilliant visualization team, but it was also an honor to speak with
       critics and writers daily.
 ---
