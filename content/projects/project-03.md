@@ -108,7 +108,7 @@ sections:
         alt: "Placeholder: design iteration or alternative"
         caption: >-
           To enhance efficient delivery of our design files, I built a design
-          library for faster exection.
+          library for faster execution.
         size: half-text
   - heading: Results Exceeded our Expectations
     text: >-
