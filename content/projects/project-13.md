@@ -78,7 +78,7 @@ sections:
         alt: Critique of early wireframes.
         caption: >-
           Our team was distributed throughout the Bay Area; I held virtual
-          critique rooms where teammates places stickies on my work.
+          critique rooms where teammates placed stickies on my work.
         size: text-half
   - heading: Incorporating the Design System
     text: >-
