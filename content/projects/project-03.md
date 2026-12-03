@@ -49,7 +49,7 @@ sections:
         alt: "Placeholder: image that sets the context"
         caption: >-
           The before and after designs of the dashboard enhanced with a tab
-          stucture and incorporation of the design system. 
+          structure and incorporation of the design system. 
         size: half-text
   - heading: Shifting Focus Toward a Holistic View
     text: >+
