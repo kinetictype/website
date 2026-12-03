@@ -5,9 +5,9 @@ client: Workday
 role: UI Designer
 timeline: "2018"
 goals: Design a pattern library to support people with color blindness.
-outcome: A pattern system built from basic elements, tuned for density in small
-  spaces. I met accessibility standards by interpolating colors to meet contrast
-  levels.
+outcome: >-
+  A pattern system built from basic elements, tuned for density in small spaces.
+  I met accessibility standards by interpolating colors to meet contrast levels.
 responsibilities: Visual design, research, exploration, prototyping, and recommendations.
 team: A charting developer and the design systems team.
 categories:
@@ -39,18 +39,21 @@ sections:
       - image: /images/projects/Before_FillPattern_WD.png
         sound: false
         alt: "Placeholder: image that sets the context"
-        caption: "I began with researching the legacy fill patterns on the Workday
-          platform. "
+        caption: >-
+          I began with researching the legacy fill patterns on the Workday
+          platform. 
         size: half-text
   - heading: Define Logic to Display the Patterns
-    text: The developer needed guidance on how to implement patterns. He
+    text: >-
+      The developer needed guidance on how to implement patterns. He
       experimented with random colors and shapes to test functionality, but the
       result lacked cohesion with the Workday platform.
     images:
       - image: /images/projects/Before_FillPattern_Dev.png
         sound: false
         alt: Before image of Workday chart Patterns that lacked logic.
-        caption: The developer made an attempt to design patterns and I provided
+        caption: >-
+          The developer made an attempt to design patterns and I provided
           guidance on a way to implement patterns.
         size: text-half
   - heading: Exploring Spacial Density
@@ -62,29 +65,34 @@ sections:
     images:
       - image: /images/projects/FillPattern_processMap-2.png
         sound: false
-        alt: Matrix for creating pattterns
-        caption: Working with basic elements, I created a matrix to find patterns that
+        alt: Matrix for creating patterns
+        caption: >-
+          Working with basic elements, I created a matrix to find patterns that
           would contribute to the design system library.
         size: half-text
   - heading: Challenges
-    text: This was new territory, and I developed a process for designing patterns
+    text: >-
+      This was new territory, and I developed a process for designing patterns
       on my own and proposing them to my team. I examined the foreground and
       background to determine which contrast would be the most legible.
     images:
       - image: /images/projects/FillPattern_logic.png
         sound: false
         alt: "Placeholder: a challenge and how you solved it"
-        caption: To sort out the contrast levels, I looked at normal and reverse pattern
-          structure.
+        caption: >-
+          To sort out the contrast levels, I looked at normal and reverse
+          pattern structure.
         size: text-half
   - heading: Close Collaboration with Development
-    text: I worked with a CodePen that the developer created to help me formulate
+    text: >-
+      I worked with a CodePen that the developer created to help me formulate
       the color patterns.
     images:
       - image: /images/projects/FP_Interpolation (1).png
         sound: false
         alt: "Placeholder: design iteration or alternative"
-        caption: Interpolating the colors to find the right level of contrast for the
+        caption: >-
+          Interpolating the colors to find the right level of contrast for the
           patterns.
         size: half-text
   - heading: Color Interpolation
@@ -103,7 +111,7 @@ sections:
         caption: The shipped pattern library.
         size: full
   - heading: Accessible Patterns Shipped in the Workday Platform
-    text: >+
+    text: >
       ##### The new color schemes and fill patterns significantly improved
       accessibility across the platform, making it easier for a wider range of
       individuals to navigate and interact with charts in the Workday
