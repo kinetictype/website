@@ -65,7 +65,7 @@ sections:
         caption: Our team analyzed the homepage to move toward increased engagement.
         size: text-half
   - heading: Strategically Aligned with Product
-    text: >+
+    text: >-
       ##### When design moved into the product triad with the product owner and
       development, we strategized how to access deep-dive page content more
       intuitively. Adding a new tab structure and aligning with the design
@@ -74,18 +74,14 @@ sections:
 
       > I really appreciate Kiera’s heads-down desire to do things properly and
       her process-oriented approach to design. She’s extremely proactive,
-      thoughtful, collaborative, and open to learning new things.
-
-      >
-
-      > A. Gitlin, JPMorgan Chase Design Lead, Chase Travel
-
+      thoughtful, collaborative, and open to learning new things. – A. Gitlin,
+      JPMorgan Chase Design Lead, Chase Travel
     images:
       - image: /images/projects/CustomerInsightJourney.png
         sound: false
         alt: Visual storytelling for the position of our product.
         caption: >-
-          A visualization I created to create alignment with product owners and
+          A visualization I created to build alignment with product owners and
           research to position our product.
         size: half-text
   - heading: Creating Efficient Design Files
