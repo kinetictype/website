@@ -2,11 +2,10 @@
 title: " Healthcare Software Documentation"
 tagline: Mapping how a healthcare software program gets made.
 client: Emmi Solutions
-role: Interface designer and Information graphics
+role: Interface and information graphics designer
 timeline: 2007-2008
 goals: >-
-  As Emmi Solutions was developing partnerships, one question kept coming up.
-  How is the software produced? The lead engineer was leaving the company, so he
+  As Emmi Solutions was developing partnerships, one question kept coming up: how is the software produced? The lead engineer was leaving the company, so he
   could no longer field questions. We needed documentation.
 outcome: >-
   Across User Interface work and marketing materials,  I mapped out the lead
@@ -39,7 +38,7 @@ sections:
       - image: /images/projects/NEWdiagramBefore.png
         sound: false
         alt: Original documentation
-        caption: I began with this map of the process from the Lead Engineer.
+        caption: I began with this map of the process from the lead engineer.
         size: text-half
   - heading: Mapping the production process
     text: >-
@@ -71,7 +70,7 @@ sections:
     images:
       - image: /images/projects/alberto1_before.jpg
         sound: false
-        alt: The original Screen
+        alt: The original screen
         caption: "Before: patient, doctor, and program fields in one form."
         size: half
       - image: /images/projects/alberto1_after.jpg
@@ -88,4 +87,4 @@ sections:
       departure. Management used the diagram to plan staffing and process steps
       and to communicate with potential investors and shareholders.
 ---
-Emmi Solutions developed Emmi programs, interactive Flash videos that help patients understand a medical procedure before they undergo it. Documented the production process for Emmi programs before the system's architect left, and restructured the scheduling pages in the Emmi Manager to improve the interface. 
+Emmi Solutions developed Emmi programs, interactive Flash videos that help patients understand a medical procedure before they undergo it. I documented the production process for Emmi programs before the system's architect left, and restructured the scheduling pages in the Emmi Manager to improve the interface. 

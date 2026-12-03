@@ -16,6 +16,6 @@ Cascade SF is an organization that mentors junior designers and provides inspira
 
 ### Charts and Graphs
 
-**The talk gives** people an overview of the world of charts and graphs and how to begin exploring them.
+The talk gives people an overview of the world of charts and graphs and how to begin exploring them.
 
 It was an honor to participate in this event and discuss data visualization with an engaged audience.

@@ -57,8 +57,7 @@ sections:
           relates to the others.
         size: text-half
   - heading: Actualize Feature Requirements
-    text: "Creating a map of the marketer and administrator process flows connected
-      to the system diagram. I framed the project, wrote requirements with the
+    text: "I mapped the marketer and administrator process flows and connected them to the system diagram. I framed the project, wrote requirements with the
       engineering lead, and created product wireframes. "
     images:
       - image: /images/projects/02_ui-requirementsNEW-1.png
@@ -101,4 +100,4 @@ sections:
       high-fidelity wireframes. Through this process, my system diagrams
       facilitated clear thinking about how this product was built.
 ---
-Alliance Data wanted to redesign The Moment Engine, an enterprise white-label product that helps marketers plan loyalty and marketing campaigns. I was asked to help frame the challenge: “How might we create a product that marketers with little technical knowledge could easily access and operate?” This was a highly technical product with "event learning" and "approve event attributes" that required a clear message.
+Alliance Data wanted to redesign the Moment Engine, an enterprise white-label product that helps marketers plan loyalty and marketing campaigns. I was asked to help frame the challenge: “How might we create a product that marketers with little technical knowledge could easily access and operate?” This was a highly technical product with "event learning" and "approve event attributes" that required a clear message.

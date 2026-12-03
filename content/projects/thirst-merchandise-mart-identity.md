@@ -7,7 +7,7 @@ client: 3st, for Merchandise Mart Properties
 role: Logo Mark Design
 timeline: May 2008
 goals: Design the logo concept, color palette, block-theme variations, and an
-  animated version of the mark for Merchandise Mart Properties
+  animated version of the mark for Merchandise Mart Properties.
 outcome: A concept presentation, color palette, variations on the block theme,
   and an animated "kinetic" version of the mark, presented to the client.
 responsibilities: Visual design, interaction design, concept design.

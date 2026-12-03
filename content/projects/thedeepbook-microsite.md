@@ -30,9 +30,8 @@ prototype_size: half
 sections:
   - heading: Context
     text: >+
-      The project's mission was to advertise a non-scholarly textbook from the
-      University of Chicago Press. My hypothesis led me to envision a shadow
-      puppet-like experience featuring deep-sea creatures that would entice
+      The project's mission was to advertise a non-scholarly book from the
+      University of Chicago Press. My hypothesis led me to envision a shadow-puppet-like experience featuring deep-sea creatures that would entice
       viewers to buy the book.
 
     images:
@@ -49,7 +48,7 @@ sections:
           from the book The Deep by Claire Nouvian
         caption: >-
           Animated microsite of deep-sea creatures from the book The Deep by
-          Claire Nouvian
+          Claire Nouvian.
         size: full
   - heading: Learnings
     text: >-

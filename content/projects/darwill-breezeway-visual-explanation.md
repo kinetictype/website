@@ -32,7 +32,7 @@ prototype_size: half
 sections:
   - heading: Prepress the Traditional Way
     text: >-
-      The traditional way took days or weeks; designers tracked down images,
+      The traditional way took days or weeks: designers tracked down images,
       printers prepared files, and marked-up proofs went back and forth via
       messenger or overnight mail. BreezeWay brought those steps online, so
       approval took minutes or hours. I created a before-and-after information
@@ -93,4 +93,4 @@ sections:
           upload to collaborative online proofing.
         size: full
 ---
-Darwill, a commercial printer, automated its prepress process and named it BreezeWay. For a brochure, the David James Group approached me to create a diagram explaining how BreezeWay works and why it is better than the traditional way.
+Darwill, a commercial printer, automated its prepress process and named it BreezeWay. The David James Group asked me to create a diagram for a brochure explaining how BreezeWay works and why it is better than the traditional way.

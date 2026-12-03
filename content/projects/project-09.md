@@ -41,7 +41,7 @@ sections:
         sound: false
         alt: "Placeholder: image that sets the context"
         caption: >-
-          I began with researching the legacy fill patterns on the Workday
+          I began by researching the legacy fill patterns on the Workday
           platform. 
         size: half-text
   - heading: Define Logic to Display the Patterns
@@ -54,7 +54,7 @@ sections:
         sound: false
         alt: Before image of Workday chart Patterns that lacked logic.
         caption: >-
-          The developer made an attempt to design patterns and I provided
+          The developer made an attempt to design patterns, and I provided
           guidance on a way to implement patterns.
         size: text-half
   - heading: Exploring Spacial Density

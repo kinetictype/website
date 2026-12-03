@@ -175,8 +175,8 @@ sections:
       The Service Design Map, combined with a prototype of the iPhone app,
       helped communicate the girl's journey to the client; they incorporated
       this language to describe the touchpoints a girl would encounter within
-      the GirlEffect Foundation. Additionally, the success of this project drove
+      the Girl Effect Foundation. Additionally, the success of this project drove
       the service design initiative, leading to other projects like Weight
       Watchers during a major rebrand.
 ---
-Led the team at Wieden + Kennedy in using Service Design to identify the touchpoints a girl would encounter to benefit NGOs in developing countries. The project involved discovery to learn how the concept would work. We then explored a touchpoint, an iPhone app, that would help track actions a girl would take to earn "Girl Coin", a digital currency focused on helping NGOs for this non-profit foundation.
+Led the team at Wieden + Kennedy in using Service Design to identify the touchpoints a girl would encounter to benefit NGOs in developing countries. The project involved discovery to learn how the concept would work. We then explored a touchpoint, an iPhone app, that would help track actions a girl would take to earn "Girl Coin," a digital currency focused on helping NGOs for this non-profit foundation.

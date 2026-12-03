@@ -9,9 +9,8 @@ goals: >-
   An interactive tool that lets executives compare their product's UX with
   competitors' over time.
 outcome: >-
-  Displayed research data as an interactive experience. Previously based in
-  print, as a storytelling visual description of different business areas. 
-responsibilities: Data analysis, led critique sessions, and delivered mockups.
+  Displayed research data as an interactive experience. It was previously a printed, story-driven description of different business areas. 
+responsibilities: Data analysis, critique sessions, and mockups.
 team: A data scientist, a researcher, and a product manager.
 categories:
   - Data Visualization
@@ -56,7 +55,7 @@ sections:
         alt: Visualizing the data
         caption: Storytelling principles to guide the design forward.
         size: text-half
-  - heading: Gathering stakeholder Buy-in
+  - heading: Gathering Stakeholder Buy-In
     text: >-
       As the designs took shape, I presented the work to the team and secured
       stakeholder support. Before I joined the company, the team had also been
@@ -65,7 +64,7 @@ sections:
       - image: /images/projects/03_first-draft-ux-factors-1.png
         sound: false
         alt: Initial wireframes
-        caption: The wireframes began to take shape and the design gained momentum.
+        caption: The wireframes began to take shape, and the design gained momentum.
         size: half-text
   - heading: Balancing Data Literacy with Clarity
     text: >-

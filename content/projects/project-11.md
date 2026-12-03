@@ -2,7 +2,7 @@
 title: Visual Journalist
 tagline: >-
   Built explanatory visualizations daily and early interactive graphics in
-  Flash, connecting the print paper and the ChicagoTribune.com.
+  Flash, connecting the print paper and ChicagoTribune.com.
 client: Chicago Tribune Graphics
 role: Visual Journalist, Flash Animation
 timeline: 2004-2007
@@ -34,8 +34,7 @@ sections:
   - heading: Every Day a New Adventure
     text: >-
       Every day at the Chicago Tribune was a new adventure. Depending on the
-      news of the day, I worked on 2-3 small visualizations, or, if a breaking
-      story broke, I collaborated with other artists to contribute to a larger
+      news of the day, I worked on 2-3 small visualizations, or, when news broke, I collaborated with other artists to contribute to a larger
       data story that filled an entire page. At times, I worked on a page-one
       story, designing and illustrating a visualization while editors watched me
       work. No matter the situation, I was thrilled to contribute to the team
@@ -44,7 +43,7 @@ sections:
       - image: /images/projects/artInstitute_o-1.png
         sound: false
         alt: Newspaper image of the expansion of The Art Institute of Chicago.
-        caption: The expansion of The Art Institute of Chicago's page-one story.
+        caption: Page-one story on the expansion of the Art Institute of Chicago.
         size: half-text
   - heading: Instilling discipline
     text: >-
@@ -57,8 +56,7 @@ sections:
         sound: false
         alt: Lollapalooza festival map.
         caption: >-
-          The page designer took inspiration from my map icons for Lollapalooza
-          and it became a close collaboration.
+          The page designer took inspiration from my map icons for Lollapalooza, and it became a close collaboration.
         size: text-half
   - heading: Checks and Balances
     text: >-
@@ -70,11 +68,11 @@ sections:
       - image: /images/projects/CocktailNerds_814.png
         sound: false
         alt: "illustration of a cocktail party "
-        caption: Illustration at times took a forefront over visualizing data.
+        caption: At times, illustration took precedence over visualizing data.
         size: half-text
   - heading: Working Within Tight Deadlines Daily
     text: >+
-      As a visual journalist, the day begins at noon and ends once the paper is
+      For a visual journalist, the day begins at noon and ends once the paper is
       sent to print. The paper is unique in its omnipresent, ongoing momentum. I
       enjoyed the rhythm. It is a constant cycle of feedback and collaboration,
       which makes the work great. I quickly learned my limits so I could meet
@@ -86,14 +84,12 @@ sections:
         sound: false
         alt: AT&T monopoly full circle
         caption: >-
-          This concept revealed itself through a discussion with myself,
-          writers, and page designers.
+          This concept revealed itself through a discussion between me, writers, and page designers.
         size: text-half
   - heading: Transition from print to digital
     text: >-
       Eager to bring visual journalism to the digital realm, I learned Flash and
-      began producing feature stories and investigative journalism for
-      ChicagoTribune.com
+      began producing feature stories and investigative journalism for ChicagoTribune.com.
     images:
       - video: /images/projects/project-11-chicago-tribune/your-guide-to-tut.mp4
         sound: false
@@ -116,8 +112,7 @@ sections:
         sound: false
         caption: >-
           I was inspired by pop-up books and how Grant Park was transformed by
-          the festival. Keeping landmarks in sight when among a crowd in the
-          middle of the city.
+          the festival. The map kept landmarks in sight for people in the crowd.
         size: full
   - heading: Working at the Chicago Tribune
     text: >-

@@ -1,7 +1,7 @@
 ---
 title: AI + People Analytics
 tagline: >-
-  Conceptualized and built a platform that surfaced data for an AI powered
+  Conceptualized and built a platform that surfaced data for an AI-powered
   product.
 client: Workday Analytics
 role: Product designer, strategy through shipped iteration.
@@ -55,8 +55,7 @@ sections:
         sound: false
         alt: Storyboard
         caption: >-
-          Building the personas and storyboarding were building blocks to
-          building the framework for this product.
+          Building the personas and storyboarding were building blocks for the framework for this product.
         size: text-half
   - heading: Delineating the Flow
     text: >-
@@ -69,7 +68,7 @@ sections:
       - image: /images/projects/WorkflowSketch.png
         sound: false
         alt: Map of the flow with Personas
-        caption: Mapping the flow with Personas to tell the story.
+        caption: Mapping the flow with personas to tell the story.
         size: full
   - heading: Merging with an Acquired Startup
     text: >-
@@ -116,7 +115,7 @@ sections:
       the Discovery Boards Dashboard in ReactJS. In addition to designing the
       platform's foundations with strategists and engineers, I designed a
       feature that showed how a visualization would move around the page in the
-      new React Framework.
+      new React framework.
     images:
       - video: /images/projects/WD_PA_drag-to-swap (3).mp4
         sound: false

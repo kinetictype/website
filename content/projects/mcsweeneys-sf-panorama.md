@@ -1,8 +1,7 @@
 ---
 title: San Francisco Panorama
 tagline: >-
-  Illustrating a real-estate exposé for McSweeney's Panorama, a limited edition
-  newspaper.
+  Illustrating a real-estate exposé for McSweeney's Panorama, a limited-edition newspaper.
 client: McSweeney's
 role: Illustrator
 timeline: November 2009
@@ -29,7 +28,7 @@ drawer_image_alt: The San Francisco Panorama spread with illustrations of Lembi 
 drawer_whole: false
 prototype_size: half
 sections:
-  - heading: A newspaper, and an exposé
+  - heading: A newspaper and an exposé
     text: >-
       One of the Panorama's stories was Richard Parks's two-page article about
       the Lembi Group, a family-owned company that had acquired a large share of

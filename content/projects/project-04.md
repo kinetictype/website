@@ -55,8 +55,7 @@ sections:
         sound: false
         alt: Stimulus SVG MOV
         caption: >-
-          Comparison of different allocation of funds in different periods of
-          time.
+          Comparison of fund allocations across different periods.
         size: text-half
   - heading: Ideating with Managing Directors
     text: >-
@@ -106,7 +105,7 @@ sections:
       > *Kiera was a pleasure to work with. She not only created innovative data
       visualizations (including SVGs) for data-science-literate audiences, but
       also helped foster a more data-centric culture among junior analysts just
-      starting out in coding. **-M. Hinds, Goldman Sachs Analyst***
+      starting out in coding. **— M. Hinds, Goldman Sachs Analyst***
 
     images:
       - sound: false

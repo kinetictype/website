@@ -7,10 +7,9 @@ role: UX Designer
 timeline: April 2013
 goals: "Create an Android app that displays several aspects of the Google
   Shopping Express shopping experience. "
-outcome: Document the ecosystem of the product and its various touchpoints along
-  desktop and mobile platforms.
+outcome: Documented the ecosystem of the product and its various touchpoints across desktop and mobile platforms.
 responsibilities: Created several screens to display shopping categories, view
-  the cart, add a category, checkout, remove from checkout, change quantity,
+  the cart, add a category, check out, remove from checkout, change quantity,
   shop a different store, and consolidate delivery.
 team: Met with the Google Shopping team and worked with Fluid (agency) designers.
 categories:
@@ -75,8 +74,7 @@ sections:
       screen to design. The team worked through how we would navigate the
       hierarchy, starting with category. For example, drill down by department,
       from Grocery to Dairy to Milk. Items are grouped by store, such as Nob
-      Hill Foods and Target, with quantity and price for each. We also encourage
-      shoppers to consolidate deliveries to as few stores as possible to save on
+      Hill Foods and Target, with quantity and price for each. We also encouraged shoppers to consolidate deliveries to as few stores as possible to save on
       delivery fees and reduce environmental impact.
     images:
       - image: /images/projects/Wireframes.png
@@ -101,5 +99,5 @@ sections:
       costs skyrocketed on the platform, Google noticed declining engagement and
       decided to rebrand the entire service again.
 ---
-In 2013, Google announced the transition from the old **Google Shopping to** **Google Express**, an evolved version of the platform that lets users buy products from different vendor websites and marketplaces directly on Google Express. Our team consulted with Google to propose a solution that would handle everything on the platform, from collecting payments to delivering products. At the time, it was mostly used for grocery shopping.
+In 2013, Google announced the transition from the old **Google Shopping** to **Google Express**, an evolved version of the platform that lets users buy products from different vendor websites and marketplaces directly on Google Express. Our team consulted with Google to propose a solution that would handle everything on the platform, from collecting payments to delivering products. At the time, it was mostly used for grocery shopping.
 

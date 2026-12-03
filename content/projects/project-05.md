@@ -49,8 +49,7 @@ sections:
         alt: "Map of the Fitbit self-service ecosystem "
         caption: >-
           A service blueprint to align three teams showing how customers reach
-          help, the community forums, product care, how-to videos, and contact
-          support
+          help, the community forums, product care, how-to videos, and contact support.
         size: half-text
   - heading: Let the metrics show what customers need
     text: >-
@@ -120,7 +119,7 @@ sections:
       - image: /images/projects/project-05-fitbit/06_responsive-desktop-mobile-hd.webp
         sound: false
         alt: laptop and a phone redesign
-        caption: Designing a mobile first experience responding to desktop.
+        caption: Designing a mobile-first experience that scales up to desktop.
         size: half
       - image: /images/projects/project-05-fitbit/help-fitbit-prototype.svg
         sound: false

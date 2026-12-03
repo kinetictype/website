@@ -12,7 +12,7 @@ outcome: >-
   within the team.
 responsibilities: "I worked on interaction design and concept design. "
 team: >-
-  Reported to Cisco's principal UX designer, and worked with a product manager
+  Reported to Cisco's principal UX designer and worked with a product manager
   to review requirements.
 categories:
   - UX/UI Design
@@ -58,10 +58,8 @@ sections:
         size: text-half
   - heading: A drawer of actions
     text: >-
-      I designed a new slide feature with the engineers at Flip that did not
-      exist before. An action bar slides open from a handle on each video in a
-      channel, so every action is one tap away. After completing the
-      interaction, a confirmation such as "Added to Favorites" appears in the
+      With the engineers at Flip, I designed a sliding drawer that hadn't existed before. An action bar slides open from a handle on each video in a
+      channel, so every action is one tap away. When the action completes, a confirmation such as "Added to Favorites" appears in the
       drawer.
     images:
       - video: /images/projects/flipshare-channels-drawer.mp4
