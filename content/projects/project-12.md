@@ -1,15 +1,18 @@
 ---
 title: AI + People Analytics
-tagline: Conceptualized and built a platform that surfaced data for an AI
-  powered product.
+tagline: >-
+  Conceptualized and built a platform that surfaced data for an AI powered
+  product.
 client: Workday Analytics
 role: Product designer, strategy through shipped iteration.
 timeline: 2018-2019
-goals: Define the page layout and framework for a new Analytic Application
-  platform that visualizes Workday and non-Workday data and highlights the
-  drivers of business performance.
-outcome: Converted a product strategy into a visual framework for a shipped
-  analytics platform.
+goals: >-
+  Define the page layout and framework for a new Analytic Application platform
+  that visualizes Workday and non-Workday data and highlights the drivers of
+  business performance.
+outcome: >-
+  Converted a product strategy into a visual framework for a shipped analytics
+  platform.
 responsibilities: Product design and strategy management through shipped iterations.
 team: I worked with a business analyst, a product manager, and development teams.
 categories:
@@ -28,7 +31,8 @@ drawer_whole: true
 prototype_size: half
 sections:
   - heading: Decipher the Vision
-    text: I wore both product manager and designer hats while discovering People
+    text: >-
+      I wore both product manager and designer hats while discovering People
       Analytics for Workday. Initially, I worked directly with a product
       strategist to decipher his vision. As we talked, I extracted personas,
       their characteristics, and mental models from the story and defined them.
@@ -37,26 +41,30 @@ sections:
       - image: /images/projects/Artboard 2@2x.png
         sound: false
         alt: Personas
-        caption: Defining the personas was the first step in realizing the vision of the
-          Business Analyst.
+        caption: >-
+          Defining the personas was the first step in realizing the vision of
+          the Business Analyst.
         size: half-text
   - heading: Building a Platform for People Analytics
-    text: As I sketched the storyboard for how the product would work based on the
+    text: >-
+      As I sketched the storyboard for how the product would work based on the
       personas we defined, I began building a broader workflow to design the
       platform.
     images:
       - image: /images/projects/Artboard 1@2x-5.png
         sound: false
         alt: Storyboard
-        caption: Building the personas and storyboarding were building blocks to
+        caption: >-
+          Building the personas and storyboarding were building blocks to
           building the framework for this product.
         size: text-half
   - heading: Delineating the Flow
-    text: "Through multiple discussions and iterations, I mapped out how the
+    text: >-
+      Through multiple discussions and iterations, I mapped out how the
       application would work. The development team needed to build a new
       platform for the product. Although the Discovery Boards platform was a
       static tool used for visualizing data, it had the most promise for
-      building out the Analytic Application dashboard. "
+      building out the Analytic Application dashboard. 
     images:
       - image: /images/projects/WorkflowSketch.png
         sound: false
@@ -83,11 +91,13 @@ sections:
       - image: /images/projects/people-analytics-browser-prototype.svg
         sound: false
         alt: "Prototype of early wireframes "
-        caption: A prototype the early wireframes to try to make sense of the
+        caption: >-
+          A prototype the early wireframes to try to make sense of the
           Application.
         size: text-half
   - heading: Refined Wireframes Imagining the Product
-    text: As development built the framework, I turned a static dashboard tool into
+    text: >-
+      As development built the framework, I turned a static dashboard tool into
       a dynamic page. I moved tabs to the top and created an experience that
       made it easy to drill down into more detailed information, with a drawer
       of additional stories.
@@ -95,11 +105,13 @@ sections:
       - image: /images/projects/people-analytics-hiring-drawer-prototype.svg
         sound: false
         alt: People Analytics Hiring page
-        caption: The refined Hiring page moves the tabs from the bottom of Discovery
+        caption: >-
+          The refined Hiring page moves the tabs from the bottom of Discovery
           Boards to the top.
         size: half-text
   - heading: Outcomes
-    text: This project moved quickly as we integrated with a newly acquired company.
+    text: >-
+      This project moved quickly as we integrated with a newly acquired company.
       The new company's developers integrated their codebase while we rebuilt
       the Discovery Boards Dashboard in ReactJS. In addition to designing the
       platform's foundations with strategists and engineers, I designed a
@@ -111,10 +123,11 @@ sections:
         alt: Shipped product
         size: full
   - heading: Working with an AI Platform
-    text: This complex project had many moving parts. It was exciting to build a
+    text: >-
+      This complex project had many moving parts. It was exciting to build a
       product from a concept through to execution. We also welcomed a Prague
       startup and built with their team. The product shipped in 2019 based on
       this framework, and it became a core offering and the foundation for new
       products and services for Workday Analytics.
 ---
-This ambitious project began by translating a business analyst's vision into personas, a storyboard, and ultimately an interactive dashboard platform using AI to surface people analytics from Workday data and non-Workday data. Define the page layout and framework for a new Analytic Application platform that visualizes Workday and non-Workday data to highlight the drivers of business performance.
+This ambitious project began by translating a business analyst's vision into personas, a storyboard, and ultimately an interactive dashboard platform using AI to surface people analytics from Workday data and non-Workday data.
