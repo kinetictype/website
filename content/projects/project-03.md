@@ -106,11 +106,11 @@ sections:
           To enhance efficient delivery of our design files, I built a design
           library for faster execution.
         size: half-text
-  - heading: Results Exceeded our Expectations
+  - heading: Results Exceeded Our Expectations
     text: >-
-      The shipped redesign increased engagement by 400%. Our team worked hard to
-      integrate Offers and Shopping into a unified part of the business banking
-      platform.
+      The redesign we shipped increased engagement by 400%. Our team worked hard
+      to integrate Offers and Shopping into a unified part of the business
+      banking platform.
     images:
       - image: /images/projects/Cover_EndScreen02.png
         sound: false
