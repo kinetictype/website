@@ -60,7 +60,7 @@ sections:
   - heading: Exploring Spacial Density
     text: >+
       ##### After selecting basic elements, I explored options ranging from
-      sparse to dense patterns. After selecting patterns, I began incorporating
+      sparse to dense patterns. Once I chose the patterns, I began incorporating
       colors from the design system.
 
     images:
