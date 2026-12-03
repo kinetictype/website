@@ -48,7 +48,7 @@ sections:
         sound: false
         alt: "Placeholder: image that sets the context"
         caption: >-
-          The before and after designs of the dashboard enhanced with a tab
+          The before-and-after designs of the dashboard enhanced with a tab
           structure and incorporation of the design system. 
         size: half-text
   - heading: Shifting Focus Toward a Holistic View
