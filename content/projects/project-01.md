@@ -10,7 +10,7 @@ outcome: >-
   Campaign Creation process.
 responsibilities: >-
   Facilitate service design within the Campaign Creation process and with the
-  Marketing team to identify opportunities to increase customers.
+  Marketing team to identify opportunities to increase customer sign-ups.
 team: Content designer, Marketing team
 categories:
   - Service Design
