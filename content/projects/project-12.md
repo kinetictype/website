@@ -92,8 +92,8 @@ sections:
         sound: false
         alt: "Prototype of early wireframes "
         caption: >-
-          A prototype the early wireframes to try to make sense of the
-          Application.
+          A prototype of the early wireframes, built to make sense of the
+          application.
         size: text-half
   - heading: Refined Wireframes Imagining the Product
     text: >-
