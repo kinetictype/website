@@ -1,6 +1,8 @@
 ---
 title: Girl Effect iPhone App
-tagline: "How Girl Effect could develop a digital currency to fund NGOs that support girls in developing countries."
+tagline: >-
+  How Girl Effect could develop a digital currency to fund NGOs that support
+  girls in developing countries.
 client: Nike Foundation, The Girl Effect
 role: Service Design Lead
 goals: >-
@@ -49,7 +51,7 @@ sections:
     images:
       - image: /images/projects/girl-effect/01_girl-currency-economy.png
         sound: false
-        alt: "Concept diagram of the girl currency"
+        alt: Concept diagram of the girl currency
         caption: >-
           A high-level look at the girl currency economy; for every action a
           girl takes, part of its value goes to NGOs and the rest goes to her.
@@ -166,16 +168,16 @@ sections:
       touchpoints helped us identify which option to test.
     images:
       - image: /images/projects/girl-effect/girl-effect-iphone-prototype.svg
-        alt: "Interactive prototype of the Girl Effect iPhone app"
         sound: false
+        alt: Interactive prototype of the Girl Effect iPhone app
         size: full
   - heading: Service Design Moved the Project Forward
     text: >-
       The Service Design Map, combined with a prototype of the iPhone app,
       helped communicate the girl's journey to the client; they incorporated
       this language to describe the touchpoints a girl would encounter within
-      the Girl Effect Foundation. Additionally, the success of this project drove
-      the service design initiative, leading to other projects like Weight
+      the Girl Effect Foundation. Additionally, the success of this project
+      drove the service design initiative, leading to other projects like Weight
       Watchers during a major rebrand.
 ---
-Led the team at Wieden + Kennedy in using Service Design to identify the touchpoints a girl would encounter to benefit NGOs in developing countries. The project involved discovery to learn how the concept would work. We then explored a touchpoint, an iPhone app, that would help track actions a girl would take to earn "Girl Coin," a digital currency focused on helping NGOs for this nonprofit foundation.
+I led the team at Wieden + Kennedy in using Service Design to identify the touchpoints a girl would encounter to benefit NGOs in developing countries. The project involved discovery to learn how the concept would work. We then explored a touchpoint, an iPhone app, that would help track actions a girl would take to earn "Girl Coin," a digital currency focused on helping NGOs for this nonprofit foundation.
