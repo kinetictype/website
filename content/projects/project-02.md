@@ -1,12 +1,15 @@
 ---
 title: Apiture Developer Portal
-tagline: Designed features for the Developer Portal and created a design system library.
+tagline: >-
+  Designed features for the Developer Portal and created a design system
+  library.
 client: Apiture
 role: UX Designer
 timeline: "2025"
 goals: Build out Developer Portal functionality to enable test customers.
-outcome: Designed features for the Developer portal and established a component
-  design library to improve scalability.
+outcome: >-
+  Designed features for the Developer portal and established a component design
+  library to improve scalability.
 responsibilities: |-
   Design System, 
   UX/UI Design
@@ -31,7 +34,8 @@ prototype_size: half
 prototype_title: Apiture Developer Portal clickable prototype
 sections:
   - heading: Understanding the Ecosystem
-    text: Initially, I explored the problem and mapped the domain. We focused on the
+    text: >-
+      Initially, I explored the problem and mapped the domain. We focused on the
       dashboard, API documentation, and the "Try It" functionality. I discussed
       the experience and goals with several engineers to better understand the
       project's vision. Connecting research with strategy brings a product to
@@ -40,11 +44,13 @@ sections:
       - image: /images/projects/Dev Portal-Context.png
         sound: false
         alt: architecture
-        caption: To understand the domain, I drew a map of the sections with their
+        caption: >-
+          To understand the domain, I drew a map of the sections with their
           significance.
         size: half-text
-  - heading: Building Test Customers APis
-    text: Providing developers with a structure to test ideas was a concept I
+  - heading: Building Test Customers APIs
+    text: >-
+      Providing developers with a structure to test ideas was a concept I
       workshopped with the Product Manager; I drew while she spoke to ensure we
       shared the same mental model of what we were building.
     images:
@@ -54,7 +60,8 @@ sections:
         caption: I workshopped with the Product Manager to understand the goals.
         size: text-half
   - heading: Prototyping the experience
-    text: Building prototypes and having conversations are great ways to learn along
+    text: >-
+      Building prototypes and having conversations are great ways to learn along
       the way. Apiture's ease of communication made sharing work more enjoyable.
       We often reviewed work and moved toward the details that make a product
       work.
@@ -64,7 +71,8 @@ sections:
         alt: Prototype of Test Customers for Apiture
         size: half-text
   - heading: Designing a Design System Library
-    text: When I began working with the files, I realized the Developer Portal would
+    text: >-
+      When I began working with the files, I realized the Developer Portal would
       benefit from a resource of components that are part of the visual system.
       I enjoy documentation and building scalable products. The Developer Portal
       used a different tech stack than the consumer-facing platform. My design
@@ -74,7 +82,8 @@ sections:
       - image: /images/projects/Screenshot 2026-10-31 at 15.24.23-1.png
         sound: false
         alt: Design system colors
-        caption: Documented the colors and typography in the Library with the rest of
+        caption: >-
+          Documented the colors and typography in the Library with the rest of
           the components in the Developer Portal.
         size: text-half
   - heading: Led a Migration of Components
@@ -97,11 +106,13 @@ sections:
       - image: /images/projects/SystemDiscrepencies.png
         sound: false
         alt: "Placeholder: design iteration or alternative"
-        caption: Documented discrepancies between the two libraries to help with
+        caption: >-
+          Documented discrepancies between the two libraries to help with
           migration.
         size: half-text
   - heading: Outcomes
-    text: Although the Developer Portal used a different tech stack, the Design
+    text: >-
+      Although the Developer Portal used a different tech stack, the Design
       System Library made it easier to migrate the files we were building to a
       new system.
     images:
@@ -110,7 +121,8 @@ sections:
         alt: " shipped product"
         size: full
   - heading: Migration to the Design System
-    text: Apiture had an engaging, smart, and fun design team that I had the
+    text: >-
+      Apiture had an engaging, smart, and fun design team that I had the
       pleasure of contributing to. As I prepared documentation for the Developer
       Portal migration to the AUI Design System, I worked closely with the
       Design System team to ensure our efforts were well prepared.
