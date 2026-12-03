@@ -3,8 +3,8 @@ title: Charts and Graphs Talk
 date: 2017-02-22
 category: Talks
 excerpt: >-
-  I gave a talk on charts and graphs to over 100 attendees in downtown San
-  Francisco at the Cascade SF event.
+  I gave a talk on charts and graphs to over 100 attendees at the Cascade SF
+  event in downtown San Francisco.
 hidden: false
 description: >-
   Talk, lecture, Data Storytelling, Data Design, Information Graphics,
