@@ -1,5 +1,5 @@
 ---
-title: Darwill Breezeway Visual Explanation
+title: Darwill BreezeWay Visual Explanation
 tagline: Explaining Darwill's prepress process in six steps.
 client: David James Group for Darwill
 role: Information Graphics Designer
@@ -45,7 +45,7 @@ sections:
           The finished brochure spread: prepress the traditional way on the
           left, prepress the BreezeWay on the right.
         size: half-text
-  - heading: Making a complex process clear
+  - heading: Making a Complex Process Clear
     text: >-
       My goal was a diagram marketers could read at a glance, showing how files
       move through Darwill's four tools and who is involved at each step. How
@@ -56,7 +56,7 @@ sections:
         sound: false
         alt: v2
         size: text-half
-  - heading: Developing the diagram in six steps
+  - heading: Developing the Diagram in Six Steps
     text: >-
       I developed the diagram in six steps. Early versions mapped the flow with
       line art. Later versions added 3D rendering, a color for each tool, and
@@ -66,7 +66,7 @@ sections:
         sound: false
         alt: v3
         size: half-text
-  - heading: Pairing the diagram with a legend
+  - heading: Pairing the Diagram with a Legend
     text: >-
       To keep the diagram uncluttered, I moved the detailed descriptions into
       color-coded panels, one for each tool. Each panel uses the same color as

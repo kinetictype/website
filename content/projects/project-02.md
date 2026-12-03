@@ -19,7 +19,7 @@ website_label: Apiture Developer Portal
 categories:
   - UX/UI Design
   - Design Systems
-years: 2024-2025
+years: 2024–2025
 section: work
 start_year: 2024
 featured: true
@@ -59,7 +59,7 @@ sections:
         alt: "Placeholder: research or workshop artifact"
         caption: I workshopped with the Product Manager to understand the goals.
         size: text-half
-  - heading: Prototyping the experience
+  - heading: Prototyping the Experience
     text: >-
       Building prototypes and having conversations are great ways to learn along
       the way. Apiture's ease of communication made sharing work more enjoyable.

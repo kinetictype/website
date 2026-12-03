@@ -28,7 +28,7 @@ drawer_image_alt: Service map of the Google Shopping Express Experience
 drawer_whole: false
 prototype_size: half
 sections:
-  - heading: Mapping the whole experience
+  - heading: Mapping the Whole Experience
     text: "Google Shopping Express delivered products from local stores, often on
       the same day. Working with Fluid, I mapped the shopper's journey across
       the physical and digital parts of the service, from building a list to
@@ -45,7 +45,7 @@ sections:
         caption: "The service map: the shopper's journey loops from physical to digital
           and back, through order, item suggestion, payment, and delivery."
         size: text-half
-  - heading: Designing for new and returning customers
+  - heading: Designing for New and Returning Customers
     text: My goal was a shopping app that made it quick to find, reorder, and track
       everyday essentials. How might we help shoppers get essentials delivered
       to their door with as few steps as possible? We made assumptions about
@@ -58,7 +58,7 @@ sections:
         caption: Customer flows for new customers on the left and returning customers on
           the right, each ending at checkout or delivery.
         size: half-text
-  - heading: Drilling down to an item
+  - heading: Drilling Down to an Item
     text: Grocery shopping meant deep categories. A slide-out menu lets shoppers
       drill down by department, from Grocery to Dairy to Milk, while products
       remain visible beside the menu.
@@ -69,11 +69,10 @@ sections:
         caption: "Navigation drill-down: Shop By Department, then Grocery, Dairy, and
           Milk."
         size: text-half
-  - heading: One cart, several stores
+  - heading: One Cart, Several Stores
     text: A single order could come from several stores, making the cart the hardest
       screen to design. The team worked through how we would navigate the
-      hierarchy, starting with category. For example, drill down by department,
-      from Grocery to Dairy to Milk. Items are grouped by store, such as Nob
+      hierarchy, starting with category. Items are grouped by store, such as Nob
       Hill Foods and Target, with quantity and price for each. We also encouraged shoppers to consolidate deliveries to as few stores as possible to save on
       delivery fees and reduce environmental impact.
     images:
@@ -84,7 +83,7 @@ sections:
         caption: The home page, swiping to open the cart, and the cart grouped by store
           with a single checkout.
         size: half-text
-  - heading: Results & outcomes
+  - heading: Results & Outcomes
     text: The work documented the product ecosystem and its touchpoints across
       desktop and mobile platforms. Google was pleased with the flows and
       wireframes.
@@ -99,5 +98,5 @@ sections:
       costs skyrocketed on the platform, Google noticed declining engagement and
       decided to rebrand the entire service again.
 ---
-In 2013, Google announced the transition from the old **Google Shopping** to **Google Express**, an evolved version of the platform that lets users buy products from different vendor websites and marketplaces directly on Google Express. Our team consulted with Google to propose a solution that would handle everything on the platform, from collecting payments to delivering products. At the time, it was mostly used for grocery shopping.
+In 2013, Google launched **Google Shopping Express** (renamed **Google Express** in 2015), a platform that let users buy products from different vendor websites and marketplaces directly through Google. Our team consulted with Google to propose a solution that would handle everything on the platform, from collecting payments to delivering products. At the time, it was mostly used for grocery shopping.
 

@@ -14,7 +14,7 @@ responsibilities: Product design, including the system diagram, UI requirements,
 team: An engineering lead.
 categories:
   - UX/UI Design
-years: 2015-2016
+years: 2015–2016
 section: work
 start_year: 2015
 featured: false
@@ -79,7 +79,7 @@ sections:
         caption: The product owner's early sketches, numbered to match the steps in the
           system diagram.
         size: half-text
-  - heading: Order from a system model
+  - heading: Order from a System Model
     text: >+
       Documenting the system model first, then designing wireframes, removed the
       chaos among stakeholders and the engineering lead. The team shared one
@@ -94,7 +94,7 @@ sections:
         caption: The dashboard shows the engine's status, moments at a glance, and a
           searchable list of moments.
         size: half
-  - heading: "Mapping the System "
+  - heading: "Mapping the System"
     text: My efforts to gather requirements and map the system brought this project
       into focus. I got the project ready to move into visual design with
       high-fidelity wireframes. Through this process, my system diagrams

@@ -5,7 +5,7 @@ tagline: >-
   the Goldman Sachs Research Portal.
 client: Goldman Sachs
 role: Interactive Visualization Designer
-timeline: "2018"
+timeline: 2019–2021
 goals: Create interactive visual stories for the Goldman Sachs research portal.
 outcome: >-
   Several interactive scalable vector graphics were published to the research
@@ -17,7 +17,7 @@ team: "Managing directors and engineers "
 categories:
   - Data Visualization
   - UX/UI Design
-years: 2019-2021
+years: 2019–2021
 section: work
 start_year: 2019
 featured: false

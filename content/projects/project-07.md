@@ -37,7 +37,7 @@ drawer_image_alt: >-
 drawer_whole: false
 prototype_size: half
 sections:
-  - heading: Discovering the vision
+  - heading: Discovering the Vision
     text: >+
       Girl Effect, Nike's nonprofit foundation, asked how a digital currency
       could raise funds for NGOs supporting girls in developing countries. At
@@ -56,7 +56,7 @@ sections:
           A high-level look at the girl currency economy; for every action a
           girl takes, part of its value goes to NGOs and the rest goes to her.
         size: half-text
-  - heading: Exploring how girl currency could work
+  - heading: Exploring How Girl Currency Could Work
     text: >-
       I used my diagramming skills to distill the economy into a single picture,
       then identified the touchpoint a girl would use every day. How might we
@@ -84,7 +84,7 @@ sections:
           match each action with a donation to NGOs. Different actions are worth
           different amounts.
         size: full
-  - heading: Mapping the girl's journey
+  - heading: Mapping the Girl's Journey
     text: >-
       Service design helped us identify every touchpoint a girl would encounter,
       not just the app. We followed a 16- to 24-year-old girl named Anna from
@@ -101,7 +101,7 @@ sections:
           Anna's journey runs from awareness to success, across marketing,
           people, and digital touchpoints, as she moves from passive to active.
         size: full
-  - heading: Making every action count
+  - heading: Making Every Action Count
     text: >-
       The challenge was to make actions active, not passive, and to show a girl
       where her money goes and how she is helping. I mapped the app flow from
@@ -117,7 +117,7 @@ sections:
           The app flow under the business goal: sign up, browse a list or map of
           nearby actions, rate them, and track progress and currency earned.
         size: half-text
-  - heading: Sketching the app
+  - heading: Sketching the App
     text: >-
       I sketched how a girl would discover actions, identify which friends are
       involved, prioritize what matters to her, and track the currency she
@@ -159,7 +159,7 @@ sections:
           Ideas for browsing actions with friends, a questionnaire worth one
           coin per question, and news about girls taking action.
         size: half
-  - heading: A story the client could tell
+  - heading: A Story the Client Could Tell
     text: >-
       The service design narrative gave Girl Effect a clear way to describe the
       touchpoints a girl would encounter. As we explored how the program would
@@ -179,4 +179,4 @@ sections:
       the service design initiative, leading to other projects like Weight
       Watchers during a major rebrand.
 ---
-Led the team at Wieden + Kennedy in using Service Design to identify the touchpoints a girl would encounter to benefit NGOs in developing countries. The project involved discovery to learn how the concept would work. We then explored a touchpoint, an iPhone app, that would help track actions a girl would take to earn "Girl Coin," a digital currency focused on helping NGOs for this non-profit foundation.
+Led the team at Wieden + Kennedy in using Service Design to identify the touchpoints a girl would encounter to benefit NGOs in developing countries. The project involved discovery to learn how the concept would work. We then explored a touchpoint, an iPhone app, that would help track actions a girl would take to earn "Girl Coin," a digital currency focused on helping NGOs for this nonprofit foundation.

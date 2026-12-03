@@ -36,7 +36,7 @@ drawer_whole: true
 top_image_alt: Service blueprint and ecosystem/system map, Responsive, mobile-first designs
 prototype_size: half
 sections:
-  - heading: How might we create a self-service platform?
+  - heading: How Might We Create a Self-Service Platform?
     text: >-
       The Fitbit support site drew about 1.5 million visitors a month, most
       searching for answers to specific issues. Yet most visitors who filed a
@@ -51,7 +51,7 @@ sections:
           A service blueprint to align three teams showing how customers reach
           help, the community forums, product care, how-to videos, and contact support.
         size: half-text
-  - heading: Let the metrics show what customers need
+  - heading: Let the Metrics Show What Customers Need
     text: >-
       Fitbit had a mature product design team, yet customer service lacked a
       design presence. I consulted with three stakeholders from the User
@@ -69,7 +69,7 @@ sections:
           Damaged devices led the issues customers chose when they emailed
           support.
         size: text-half
-  - heading: Finding order in the research
+  - heading: Finding Order in the Research
     text: >-
       On the existing platform, customers who couldn't find an answer had to
       complete a multi-step questionnaire before they could call for help. My
@@ -86,7 +86,7 @@ sections:
           Heatmaps revealed users wanted to contact support, learn how to use
           their tracker, and search.
         size: half-text
-  - heading: Bridging customer support and product design
+  - heading: Bridging Customer Support and Product Design
     text: >-
       To make sense of the data, I took over an underused conference room and
       brought all the pieces together in one place to track the elements I was
@@ -94,7 +94,7 @@ sections:
       identifying the key pain points in the current experience, I quickly
       sketched new ways to access articles (regrouping 17 categories into 4),
       identify a tracker, search, and reach the community. After the first
-      month, I joined forces with the Product Team for feedback. The critique
+      month, I joined forces with the product team for feedback. The critique
       sessions bridged gaps between teams and improved relationships, and the
       cross-team meetings continued beyond this effort. 
     images:
@@ -108,7 +108,7 @@ sections:
       - sound: false
         alt: War room with research, articles, and room for critique.
         size: full
-  - heading: Designing mobile first
+  - heading: Designing Mobile First
     text: >-
       Metrics showed that most people accessed help on their phones while on the
       go, so I took a mobile-first approach and then designed the desktop
@@ -128,7 +128,7 @@ sections:
           playing the Allie, Josh and Susan scenarios in turn
         caption: The prototype plays each persona's scenario. Tap the phone to explore.
         size: half
-  - heading: A system map
+  - heading: A System Map
     text: >-
       The new designs and overall user experience were well received by the Help
       team and the broader stakeholder group. I compiled the artifacts into a
@@ -143,7 +143,7 @@ sections:
           The system map connected every screen of help.fitbit.com, the
           community forums, and the logged-in experience.
         size: full
-  - heading: What carried forward
+  - heading: What Carried Forward
     text: >-
       Although the redesign did not ship, a few things outlasted it. Mapping the
       customer journey gave three teams with competing priorities a shared

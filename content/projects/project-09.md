@@ -15,7 +15,7 @@ categories:
   - Data Visualization
   - UX/UI Design
   - Design Systems
-years: 2018-2019
+years: 2018–2019
 section: work
 start_year: 2018
 featured: false

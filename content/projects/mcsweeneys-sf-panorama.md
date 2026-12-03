@@ -28,7 +28,7 @@ drawer_image_alt: The San Francisco Panorama spread with illustrations of Lembi 
 drawer_whole: false
 prototype_size: half
 sections:
-  - heading: A newspaper and an exposé
+  - heading: A Newspaper and an Exposé
     text: >-
       One of the Panorama's stories was Richard Parks's two-page article about
       the Lembi Group, a family-owned company that had acquired a large share of
@@ -40,7 +40,7 @@ sections:
         sound: false
         alt: Ink drawing of 1945 Hyde Street, a building with arched doorways
         size: half-text
-  - heading: Drawing every building
+  - heading: Drawing Every Building
     text: >-
       My goal was to let readers see the holdings, building by building, in a
       style that reflects the era when these properties were built. When drawing
@@ -50,7 +50,7 @@ sections:
       - image: /images/projects/01_panorama-spread2-1.png
         sound: false
         size: full
-  - heading: From photographs to the page
+  - heading: From Photographs to the Page
     text: >-
       Working from photographs, I simplified each facade to its essential lines,
       preserving the details that make each building recognizable, such as bay

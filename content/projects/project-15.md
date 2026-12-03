@@ -3,7 +3,7 @@ title: Flipshare for Android
 tagline: Develop a custom Android user interface for the Flipshare application.
 client: Flip Video
 role: UX Designer
-timeline: 2009 – 2010
+timeline: 2009–2010
 goals: Develop a user interface custom-built for Android.
 outcome: >-
   For the Flipshare Android app, I designed screens for downloading, sharing,
@@ -34,8 +34,7 @@ sections:
   - heading: Documenting for Understanding
     text: >-
       I began by auditing the existing app and competing apps, then documented
-      the system we were working with. While working with the Principal
-      Designer, I would visualize how aspects of the software worked.
+      the system we were working with. While working with the principal designer, I would visualize how aspects of the software worked.
     images:
       - image: /images/projects/01_NEWuse-case-diagram.png
         sound: false
@@ -44,7 +43,7 @@ sections:
           Use-case diagrams, based on interviews, show five ways people share
           videos through channels.
         size: half-text
-  - heading: Designing for the way people share
+  - heading: Designing for the Way People Share
     text: >-
       My goal was to build an app that felt native to Android and made video
       sharing simple. How might we let people download, share, and view video
@@ -56,7 +55,7 @@ sections:
       - image: /images/projects/flipshare-favorite.gif
         sound: false
         size: text-half
-  - heading: A drawer of actions
+  - heading: A Drawer of Actions
     text: >-
       With the engineers at Flip, I designed a sliding drawer that hadn't existed before. An action bar slides open from a handle on each video in a
       channel, so every action is one tap away. When the action completes, a confirmation such as "Added to Favorites" appears in the
@@ -78,7 +77,7 @@ sections:
           and the icon staying highlighted
         caption: Tap the star to add a video to Favorites; the icon stays highlighted.
         size: half
-  - heading: Tap and hold
+  - heading: Tap and Hold
     text: >-
       Tapping and holding a video opens a menu over a gray screen, with the
       video's thumbnail and title at the top so the viewer keeps sight of the
@@ -92,7 +91,7 @@ sections:
           Press and hold a row until the blue fill completes, then pick an
           action.
         size: half-text
-  - heading: Viewing photos and video
+  - heading: Viewing Photos and Video
     text: >-
       During video playback, an overlay displays the play controls, share, and
       mark buttons, keeping all actions in one place. I surveyed the video
@@ -106,7 +105,7 @@ sections:
           trackball
         caption: Scroll with the trackball and tap a photo to select it.
         size: text-half
-  - heading: Cut my teeth on the Android phone
+  - heading: Cut My Teeth on the Android Phone
     text: >-
       The Android had a trackball and hardware buttons, which, at first, felt
       like an extra flipper when playing pinball. It added another element to my

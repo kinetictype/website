@@ -4,7 +4,7 @@ tagline: A modular logo built from the letters of the name.
 summary: >-
   Develop a logo concept in which blocks represent the letters of the company
   name, conveying the company's modularity.
-client: 3st, for Merchandise Mart Properties
+client: Thirst, for Merchandise Mart Properties
 role: Logo Mark Design
 timeline: May 2008
 goals: >-
@@ -23,7 +23,7 @@ start_year: 2008
 featured: false
 hidden: false
 description: >-
-  A modular logo concept for Merchandise Mart Properties, designed at 3st with
+  A modular logo concept for Merchandise Mart Properties, designed at Thirst with
   Rick Valicenti, where blocks stand for the letters of the name.
 cover: /images/logos/3rstLogo.svg
 drawer_image: /images/projects/mmp-form-C-2.gif
@@ -31,7 +31,7 @@ drawer_image_alt: Animated Merchandise Mart Properties mark, built from colored 
 drawer_whole: false
 prototype_size: half
 sections:
-  - heading: A mark for a modular space
+  - heading: A Mark for a Modular Space
     text: >+
       Blocks represent the letters of the company name, so each word becomes a
       set of blocks of a matching length. This became a language of forms I
@@ -46,7 +46,7 @@ sections:
           Each word becomes a block in proportion to its letters, and each block
           can lie flat or stand up.
         size: half-text
-  - heading: Blocks that rearrange
+  - heading: Blocks That Rearrange
     text: >-
       Making a mark that can change while staying recognizable constrains the
       creative process, leading to more possibilities. How might we build an
@@ -57,7 +57,7 @@ sections:
         alt: combinations of options
         caption: Combinations of options.
         size: text-half
-  - heading: A mark that evolves
+  - heading: A Mark That Evolves
     text: >-
       I designed variations on the block theme in a color palette of blue,
       green, magenta, and black, one color for each word. Seen in three
@@ -71,7 +71,7 @@ sections:
           and black, from flat shapes to three-dimensional stacks
         caption: "A mark that evolves: the same four blocks in many arrangements."
         size: full
-  - heading: Bringing the marks to life
+  - heading: Bringing the Marks to Life
     text: >-
       Putting the marks together in animation is the most compelling aspect of
       this concept. I created a kinetic version in which the blocks slide and
@@ -99,7 +99,7 @@ sections:
         alt: Merchandise Mart form design, second version (animated)
         caption: The full sequence, moving from one form to the next.
         size: full
-  - heading: Presented to the client
+  - heading: Presented to the Client
     text: >-
       We presented the concept, the color palette, the variations, and the
       kinetic mark to the client. In the end, they wanted something less dynamic

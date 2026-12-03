@@ -3,7 +3,7 @@ title: " Healthcare Software Documentation"
 tagline: Mapping how a healthcare software program gets made.
 client: Emmi Solutions
 role: Interface and information graphics designer
-timeline: 2007-2008
+timeline: 2007–2008
 goals: >-
   As Emmi Solutions was developing partnerships, one question kept coming up: how is the software produced? The lead engineer was leaving the company, so he
   could no longer field questions. We needed documentation.
@@ -15,7 +15,7 @@ responsibilities: Visual Design, Interface Design, Design System management
 team: The departing system architect and the management team.
 categories:
   - UX/UI Design
-years: 2007 – 2008
+years: 2007–2008
 section: work
 start_year: 2007
 featured: false
@@ -40,14 +40,12 @@ sections:
         alt: Original documentation
         caption: I began with this map of the process from the lead engineer.
         size: text-half
-  - heading: Mapping the production process
+  - heading: Mapping the Production Process
     text: >-
       My goal was to capture the architect's understanding of the process in a
       format the whole company could read. How might we show every step, role,
       and handoff in producing a new Emmi program on a single page? I shared the
-      visualization across the company. Management used the diagram to plan
-      staffing and process steps and to communicate with potential investors and
-      shareholders.
+      visualization across the company.
     images:
       - image: /images/projects/NEW_Emmi_process_diagram.png
         sound: false
@@ -81,7 +79,7 @@ sections:
           each have their own group, with clearer ways to narrow the program
           list.
         size: half
-  - heading: A shared picture of the process
+  - heading: A Shared Picture of the Process
     text: >-
       The documentation of the production process outlasted the architect's
       departure. Management used the diagram to plan staffing and process steps

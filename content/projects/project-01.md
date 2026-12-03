@@ -3,7 +3,7 @@ title: Service Design Reveals Insights
 tagline: Utilized a Service Blueprint to Enhance the Campaign Creation Process
 client: JPMorgan Chase
 role: UX Design Lead
-timeline: 2021-2023
+timeline: 2021–2023
 goals: Learn why the campaign struggled to increase customer sign-ups.
 outcome: >-
   A service design map that outlined opportunities for engagement in the
@@ -14,7 +14,7 @@ responsibilities: >-
 team: Content designer, Marketing team
 categories:
   - Service Design
-years: 2021-2023
+years: 2021–2023
 section: work
 start_year: 2022
 featured: true
@@ -28,8 +28,7 @@ prototype_size: half
 sections:
   - heading: Learning About Campaign Creation
     text: >-
-      The design team stepped in to collaborate with Marketing to understand the
-      Campaign Creation Process. We were a new team, so we approached the
+      The design team stepped in to collaborate with Marketing to understand the Campaign Creation process. We were a new team, so we approached the
       project as a learning opportunity. As the team described the process, we
       uncovered several undocumented aspects of campaign creation.
     images:
@@ -62,7 +61,7 @@ sections:
       > *Kiera is a great design partner. She created a framework to help us map
       the merchant’s journey and identify pain points, gaps, and opportunities.
       We used the journey to facilitate conversations with our product partners
-      and connect them to the merchant experience. – S. Colwell, JPMorgan Chase
+      and connect them to the merchant experience. — S. Colwell, JPMorgan Chase
       Content Designer*
     images:
       - image: /images/projects/Service_Poster-1.png
@@ -100,7 +99,7 @@ sections:
           came up often.
         size: half-text
   - heading: Understanding Led to Focused Decision Making
-    text: "##### After developing a holistic understanding of the Campaign Creation Process, Chase acquired\_[Figg.com](http://Figg.com)\_to manage the Chase Offers Campaign. My work on this project helped management identify the flow's complexity and determine how to address it.\n\n"
+    text: "##### After developing a holistic understanding of the Campaign Creation process, Chase acquired\_[Figg.com](http://Figg.com)\_to manage the Chase Offers Campaign. My work on this project helped management identify the flow's complexity and determine how to address it.\n\n"
     images:
       - image: /images/projects/Service_Poster.png
         sound: false

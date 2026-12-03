@@ -22,7 +22,7 @@ featured: false
 hidden: false
 description: Data Visualization for competitive Benchmarking
 cover: /images/logos/user-testing-icon-svgrepo-com.svg
-cover_alt: User Testing Logo
+cover_alt: UserTesting logo
 drawer_image: /images/projects/thumbs/usertesting.webp
 drawer_image_alt: The UserTesting benchmark Score Breakdown in a browser window
 drawer_whole: true
@@ -44,7 +44,7 @@ sections:
           To get a sense of the material I was working with, I mapped out the
           categorical data from an overview to specific data.
         size: half-text
-  - heading: How might we translate a printed document to an interactive experience?
+  - heading: How Might We Translate a Printed Document to an Interactive Experience?
     text: >-
       To visualize what this product would look like, I used interactive data
       visualization and categorized the wireframes to show an overview, top
@@ -114,10 +114,10 @@ sections:
         size: full
   - heading: Scoping the Vision from the Beginning
     text: >-
-      When I joined the team at User Testing after nine months of discovery,
+      When I joined the team at UserTesting after nine months of discovery,
       management had begun looking in a different direction. They ultimately
       decided to pivot. It was exciting to bring data visualization skills to a
       talented team with a brand-new design system. I learned how crucial it is
       to have a design lead from the start to scope the vision.
 ---
-Competitive benchmarking was a research area that User Testing would send to clients as a file they could review to see how their company compared with others in their industry. Before I joined the team, the project had been in discovery for nine months, and they wanted a solution that would make the statistics visible in the first release. This project aimed to replace a static, linear report with an interactive tool that lets executives compare their product's UX against competitors over time**.**
+Competitive benchmarking was a research area that UserTesting would send to clients as a file they could review to see how their company compared with others in their industry. Before I joined the team, the project had been in discovery for nine months, and they wanted a solution that would make the statistics visible in the first release. This project aimed to replace a static, linear report with an interactive tool that lets executives compare their product's UX against competitors over time.

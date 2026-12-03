@@ -5,7 +5,7 @@ tagline: >-
   Flash, connecting the print paper and ChicagoTribune.com.
 client: Chicago Tribune Graphics
 role: Visual Journalist, Flash Animation
-timeline: 2004-2007
+timeline: 2004–2007
 goals: >-
   Create visual explanations of daily news, with occasional investigative
   journalism stories.
@@ -18,7 +18,7 @@ responsibilities: >-
 team: " Reporters, visualization artists, illustrators, page designers, and editors."
 categories:
   - Data Visualization
-years: 2004-2007
+years: 2004–2007
 section: work
 start_year: 2004
 featured: false
@@ -45,7 +45,7 @@ sections:
         alt: Newspaper image of the expansion of The Art Institute of Chicago.
         caption: Page-one story on the expansion of the Art Institute of Chicago.
         size: half-text
-  - heading: Instilling discipline
+  - heading: Instilling Discipline
     text: >-
       Visual journalism introduced me to ethical practices of accuracy and to
       working within an established design system, all at a rapid pace. Knowing
@@ -86,7 +86,7 @@ sections:
         caption: >-
           This concept revealed itself through a discussion between me, writers, and page designers.
         size: text-half
-  - heading: Transition from print to digital
+  - heading: Transition from Print to Digital
     text: >-
       Eager to bring visual journalism to the digital realm, I learned Flash and
       began producing feature stories and investigative journalism for ChicagoTribune.com.
@@ -98,7 +98,7 @@ sections:
           This was a feature print story that I turned into an interactive
           experience.
         size: half-text
-  - heading: Breaking news
+  - heading: Breaking News
     text: >-
       One of the best feelings was being pulled into a breaking-news story and
       surrounded by the paper's best minds.

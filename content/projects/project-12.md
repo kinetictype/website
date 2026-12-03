@@ -5,7 +5,7 @@ tagline: >-
   product.
 client: Workday Analytics
 role: Product designer, strategy through shipped iteration.
-timeline: 2018-2019
+timeline: 2018–2019
 goals: >-
   Define the page layout and framework for a new Analytic Application platform
   that visualizes Workday and non-Workday data and highlights the drivers of
@@ -17,7 +17,7 @@ responsibilities: Product design and strategy management through shipped iterati
 team: I worked with a business analyst, a product manager, and development teams.
 categories:
   - UX/UI Design
-years: 2018-2019
+years: 2018–2019
 section: work
 start_year: 2018
 featured: false
@@ -33,8 +33,7 @@ sections:
   - heading: Decipher the Vision
     text: >-
       I wore both product manager and designer hats while discovering People
-      Analytics for Workday. Initially, I worked directly with a product
-      strategist to decipher his vision. As we talked, I extracted personas,
+      Analytics for Workday. Initially, I worked directly with a business analyst to decipher his vision. As we talked, I extracted personas,
       their characteristics, and mental models from the story and defined them.
       This helped us understand who we were building this platform for.
     images:
@@ -42,8 +41,7 @@ sections:
         sound: false
         alt: Personas
         caption: >-
-          Defining the personas was the first step in realizing the vision of
-          the Business Analyst.
+          Defining the personas was the first step in realizing the vision of the business analyst.
         size: half-text
   - heading: Building a Platform for People Analytics
     text: >-
