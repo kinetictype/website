@@ -2,11 +2,13 @@
 title: Charts and Graphs Talk
 date: 2017-02-22
 category: Talks
-excerpt: I gave a talk on charts and graphs to over 100 attendees in Downtown
-  San Francisco at the Cascade SF event.
+excerpt: >-
+  I gave a talk on charts and graphs to over 100 attendees in downtown San
+  Francisco at the Cascade SF event.
 hidden: false
-description: Talk, lecture, Data Storytelling, Data Design, Information
-  Graphics, Challenger Space Shuttle explosion
+description: >-
+  Talk, lecture, Data Storytelling, Data Design, Information Graphics,
+  Challenger Space Shuttle explosion
 cover: /images/journal/Screenshot 2026-10-19 at 13.07.25.png
 cover_alt: Slide from Charts and Graphs talk
 ---
