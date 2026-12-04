@@ -6,7 +6,7 @@ site_title: Kiera Westphal — Design Engineer
 description: >-
   Kiera Westphal is a visualization designer in Berlin, working across
   information design, data visualization, and design systems.
-tagline: Visualization Designer
+tagline: Design Engineer
 job_title: Design Engineer
 location: Berlin, Germany
 portrait: /images/kiera-westphal-portrait.webp
