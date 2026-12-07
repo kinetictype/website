@@ -78,8 +78,8 @@ sections:
   - heading: Challenges
     text: >-
       This was new territory, and I developed a process for designing patterns
-      on my own and proposing them to my team. I examined the foreground and
-      background to determine which contrast would be the most legible.
+      and proposed them to my team. I examined the foreground and background to
+      determine which contrast would be the most legible.
     images:
       - image: /images/projects/FillPattern_logic.png
         sound: false
