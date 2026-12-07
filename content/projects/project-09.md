@@ -93,8 +93,8 @@ sections:
         size: text-half
   - heading: Close Collaboration with Development
     text: >-
-      I worked with a CodePen that the developer created to help me formulate
-      the color patterns.
+      I worked with a product the developer created to help me formulate the
+      color patterns.
     images:
       - image: /images/projects/FP_Interpolation (1).png
         sound: false
