@@ -110,8 +110,8 @@ sections:
       ##### Based on legibility standards, I used color interpolation to blend
       the two values. This produced a set of high-contrast
       color-and-fill-pattern pairs. This project incorporated accessibility and
-      consistency into Workday's charting library, which added positive business
-      value.
+      consistency into Workday's charting library, connected it to the design
+      system's colors, and created positive business value.
     images:
       - image: /images/projects/ShippedPattern-1.png
         sound: false
