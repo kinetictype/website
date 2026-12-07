@@ -99,8 +99,8 @@ sections:
       - image: /images/projects/FP_Interpolation (1).png
         sound: false
         alt: >-
-          CodePen comparing color rows interpolated at 0.35 and 0.6, with
-          contrast ratios that turn from red to green at 0.6
+          Comparing color rows interpolated at 0.35 and 0.6, with contrast
+          ratios that turn from red to green at 0.6
         caption: >-
           Interpolating the colors to find the right level of contrast for the
           patterns.
