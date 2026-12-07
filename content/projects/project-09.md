@@ -7,7 +7,7 @@ timeline: "2018"
 goals: Design a pattern library to support people with color blindness.
 outcome: >-
   A pattern system built from basic elements, tuned for density in small spaces.
-  I met accessibility standards by interpolating colors to reach the required
+  I met accessibility standards by interpolating colors to reach the right
   contrast.
 responsibilities: Visual design, research, exploration, prototyping, and recommendations.
 team: A charting developer and the design systems team.
@@ -17,10 +17,12 @@ categories:
   - Design Systems
 years: 2018–2019
 section: work
-description: "Designing accessible chart fill patterns for Workday, using color interpolation to meet contrast standards for people with color blindness."
 start_year: 2018
 featured: false
 hidden: false
+description: >-
+  Designing accessible chart fill patterns for Workday, using color
+  interpolation to meet contrast standards for people with color blindness.
 cover: /images/logos/workdayColor.svg
 cover_alt: Workday logo
 drawer_image: /images/projects/thumbs/workday-chart-accessibility.webp
@@ -126,6 +128,7 @@ sections:
       accessibility across the platform, making it easier for a wider range of
       individuals to navigate and interact with charts in the Workday
       enterprise. The patterns shipped, met usability and contrast standards,
-      and were incorporated into the design system. The project was well received.
+      and were incorporated into the design system. The project was well
+      received.
 ---
 When I joined the company, Workday Analytics was replacing the current visualization library with one capable of handling larger volumes of data. Over two months, I audited the current framework, conceptualized a pattern-based approach, implemented the designs, and tested the patterns internally. Accessibility is the ethically right thing to do. I was thrilled to have the opportunity to contribute to this feature.
