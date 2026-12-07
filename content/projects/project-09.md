@@ -121,12 +121,11 @@ sections:
         caption: The shipped pattern library.
         size: full
   - heading: Accessible Patterns Shipped in the Workday Platform
-    text: >
+    text: >-
       ##### The new color schemes and fill patterns significantly improved
       accessibility across the platform, making it easier for a wider range of
       individuals to navigate and interact with charts in the Workday
       enterprise. The patterns shipped, met usability and contrast standards,
-      and were incorporated into the design system. The project was well
-      received.
+      and were incorporated into the design system.
 ---
 When I joined the company, Workday Analytics was replacing the current visualization library with one that could handle larger volumes of data. Over two months, I audited the current framework, conceptualized a pattern-based approach, implemented the designs, and tested the patterns internally. Accessibility is the ethically right thing to do; I was thrilled to contribute to this feature.
