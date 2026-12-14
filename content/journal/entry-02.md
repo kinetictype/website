@@ -1,12 +1,14 @@
 ---
-title: Journal Entry Title 02
+title: life map
 date: 2026-08-14
 category: Teaching
-excerpt: One or two sentences that introduce entry 02. Shown under the title on
-  the entry page.
+excerpt: >-
+  One or two sentences that introduce entry 02. Shown under the title on the
+  entry page.
 hidden: true
-description: Placeholder description of journal entry 02 for search engines and
-  link previews.
+description: >-
+  Placeholder description of journal entry 02 for search engines and link
+  previews.
 cover: /images/journal/entry-02-cover.svg
 cover_alt: Placeholder image for journal entry 02
 ---
