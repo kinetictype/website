@@ -1,12 +1,14 @@
 ---
-title: Journal Entry Title 05
+title: bizart cards
 date: 2026-03-30
 category: Process
-excerpt: One or two sentences that introduce entry 05. Shown under the title on
-  the entry page.
+excerpt: >-
+  One or two sentences that introduce entry 05. Shown under the title on the
+  entry page.
 hidden: true
-description: Placeholder description of journal entry 05 for search engines and
-  link previews.
+description: >-
+  Placeholder description of journal entry 05 for search engines and link
+  previews.
 cover: /images/journal/entry-05-cover.svg
 cover_alt: Placeholder image for journal entry 05
 ---
